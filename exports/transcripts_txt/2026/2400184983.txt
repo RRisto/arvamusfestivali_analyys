@@ -1,1 +1,801 @@
-Tere, minu nimi on Andres Kostiv. Olen siis hetk-, hetkel AI koolitaja siin täna. Ja pikemalt siis tegutsenud digiteenuste strateegina aastast, siis ma arvan, suht ammu, kaks tuhat kaksteist ja kaks tuhat neliteist kümme pluss aastat. Ja kogu see, see suurem mõte, miks neid nagu AI koolitusi teha, et, et sellest siis Eesti rahvas sellises AI targaks teha. Ja, ja noh, ma, ma võib-olla ennast tõstan sinna üheksakümnendate keskpaika, kus siis Henn Sarv ja Peeter Marvet ja, ja teised legendid koolitasid Eesti rahvast nagu vaata maailma või, või tiigrihüppe poole pealt, et siis, et, et minu nagu soov on ka selline, et kui viisteist aastat tagasi oli selline guugeldamise oskus oli nagu inimestel nagu oled, sa oskad guugeldada versus see, et sa guugeldad, siis praegult noh, ma tean väga palju sisekoolitusi igal pool ja ma kohtun, et enamasti inimestel ei ole seda nagu, nagu baar, baas AI kasutamisega oskust ja täna, täna selleks me olemegi siin, et, et õppida siis nagu erinevaid, erinevaid nippe ja trikke. Aga kui kellelgi vähegi võimalik, telefon välja võtta, see on nagu lennuki parda check in see, mis Ryanairil seal lennujaamas. Et ennast võtta üks siuke minutikese, kaks ja ennast registreerida töötuppa. Et me, et see on pärast abiks lihtsalt, et me saame lasta AI-l andmeid analüüsida. Et vist jah niisugune check in, et et sellest, kes, kes saab, et sellest on abi. Ühe eest, okei. Laadis, jah, okei, check-in, check in Ryanari, check-in, pardaregistreerimine. Ei küsitud, ei. Ei ole pinguta. Nii. Et lihtsalt seal registreerida, et check-in koolitusele, kes, kes osaleb, siis võib selle QR koodi ära pildistada oma ägedate Zoom telefonidega. Aga lähme siis asja kallale, et jah, ambitsioon, väga lihtne, kõige AI targem rahvas ja veel nagu maailma mõttes on, on, kellele järgi jõuda, esimesena võib-olla hüppab pähe Singapur, kellest tahaks nagu ette jõuda, kes on kogu seal Aasia ühenduste nagu väga suur Euroopa ja Aasia vaheline finantskeskus, mida, mida väga palju siis AI juhib ja noh, küsimus on see, et mis ka Singapur on väike riik tehnoloogiliselt väga arenenud, et siis, et Eesti oleks siis kõige Avitargem rahvas, et väga hea ambitsioon. Et siis AItarkus nagu sõltub sellest, nagu põhilistest ABC nagu AI oskustest, aga mitte see, et ma oskan chat'ida, vaid päriselt, kui ma midagi päriselt vaja ära teha. Ja ma teen selle nagu tõhusalt ja efektiivselt ära. Et see on nagu see esimene samm, mis, mis see võiks, mis võiks nagu toimuda. Ja noh, ma endast siin ei räägi, aga üldiselt olen siis teinud jah erinevaid nii riigiasutustele kui erasektorile kui start-up'idele, igale poole erinevaid koolitusi, aga mis täna on siis menüüs, et oskate koostada tõusevaid prompte? Siis natuke kaardistada mingeid tüütut või ajamahukat tööprotsessi, millegipärast võib ka see mingi talu renoveerimine olla, kui kellelgi on rahad mängus või sugu, sugulaste talu vaja ära renoveerida, et niisugune protsess võib ka vabalt olla. Tuvastuse kohad, kus tehisin aru säästab aega, vähendab käsitöö parandab kvaliteeti, siis ma natuke näitan siis koopilotis demonstratsiooni, kuna koopilet on de facto siis nii suurettevõtetes kui riigisektoris kõige nagu turvalisem viis, siis nagu küberturvalisuse muret nagu AI osas nagu vähendada, et siis arhitektuuri mõttes kasutab meil SMIT, politsei, kiirabi ja nii edasi, eks ole. Pangad, et selles mõttes natuke näitan, aga jällegi kellelgi on telefonis kaasas mõni muu klaude või chatity või gemi, nii et tegelikult see, need, need põhimõtted kehtivad kõikide suurkeelemudelite puhul, mis me läbi käime. Ja just ja täna natuke läheb aega üle, et siis saab kamandada oma AI assistendi, et mõte ei ole see, et sa lähed nagu pea ees vette ja tuimalt peale ja teed oma AI assistendi ära, vaid tegelikult Assistent planeeritakse põhimõtteliselt Wordi fail ja sa planeerid, mida ta tahab teha ja siis selle, see, see printsiip on seepärast oluline. Mis nagu aru saada, et, et kui sul süsteemid mingil põhjusel vahetuvad, näiteks Trump ei luba enam AI-d ja tegelikult tuleb Prantsusmaa Mistrali LM näiteks organisatsioonis kasutusele võtta, siis sul need agentide jaoks loodud nagu tööprotsess on dokumenteeritud ja nende nagu kolimine ühe AI pealt teisele on nagu lihtne versus sellega, et sa kõik siis vormistad ühte kohta ära ja siis Trump ütleb, et rohkem ei saa kui NATO kaitsekulusid ei tõsta. Et, et siis. Jah, aga võtan see, et sul siis AI ei ole ühe teenusepakkujast sõltumatu, vaid vajadusel sa saad nagu ümber kolida ühest kohast teise, see on ka Euroopa, siis AI direktiivi üks põhimõtteid, mis järgmine aasta jõustub. Nii, aga meil on hästi praktiline, et kõigepealt näpud soojaks selles mõttes. Te siin chat'ite, kes räägivad, kes, kes käsi püsti, kes on chat'inud telefonis? Noh, suht kiiresti teete, eks ole, sõprade sõbrannadega ja, ja, ja, ja siis oma lähedastega. Aga mis on niisugune esimene harjutus, on see, et telefonis, no iPhone'is on, ma tean, on olemas notes rakendus ja seal Androidil on ilmselt ka mingisugune kiip, näiteks on väga okei rakenduskoda või siis Google Docs on nagu Androidi sees. Ehk siis esimene harjutus, mis me teekski nagu praktiliselt ära, on see, et. Võtaksite sellise, ma vaatan oma kella ka, võtaks niisugust nagu viis minutit aega. Ja mõtlete sellisele, siukene, sellise paari nädala jooksul, võib-olla enne puhkusi, mis siin nagu praegu on puhkuste aeg on ju. Paljud inimesed pole tööl, aga paar nädalat enne puhkust võib-olla või oli niisugune nagu nagu tüütu noh, mingi tüütu probleem, mis on vaja lahendada. Kas tööalaselt või noh, niisugune nagu ütleme see probleemi lahendamine võiks olla nagu mitmeid päevi nagu reaalselt, nagu noh, kui see probleem nagu laheneks, kui ta läheks lihtsaks, siis noh, see oleks niisugune mitmeid päevi selle probleemi lahendamisega seisva kategooria probleem, et viis minutit nagu mõelda ja see probleemi tulemuseks on põhimõtteliselt probleemiks on trallal la lap-, noh, panetegi endale üheselt kiirelt probleemiks oli või on või on noh, lähete tööle tagasi, lähete tagasi, jälle see probleem on seal, eks ole, see on inimestevaheline koostöö olla või mingi protsess olla. Kõik sobib, piisavalt see, et on nagu sihuke suur probleem, mida siin poole tunniga ütleme ära ei lahenda, vaid vajab seal päevi mõtlemist, analüüsimist, suhtlemist, mida iganes, võtan viis minutit aega. Et siis taustaks on siis teiste lavade mumin. Et kes hiljem tulid, istuge maha, et meil on siin mitmetapiline koolitus, et et kõik, mis toimub, on slaidide peal. Et tehke agaralt kaasa. Just ja tooli peal on ka siis märkmepaberite pliiatsid, et kes siis soovib endale kirjalikult võib-olla nagu läbi mõelda seda probleemi. Ja üks jalg üle teise põlve peale väga mugav kirjutada. Et siis viis minutit võtame aega. No nii aeg on ümber, nagu kaitseväes öeldakse, et kuulab siia. Okei. Järgmine ülesanne on siis, kui probleem on nagu olemas, siis me tegime, põhimõtteliselt noh, hea oleks teha mustand eraldi dokumendis, aga nüüd on nutitelefoni nagu kätte võtta endale. Ja kui teil on mõni, siis AI rakendus endale telefoni tõmmatud, siis kasutage seda. Kui ei ole AI rakendust telefoni tõmmatud, siis üks väga lihtne nipp, mida kasutada, ma näitan teile. Mul on siin kompuuter olemas. Kompuutris on siis niisugune asi nagu meil on Google com. See on nagu harjutamise mõttes lihtsalt on Google com. Ja teil on siis, paremal on siis AI režiimi, ma näitan korra siis mobiili vaates võib-olla issam, ma teen suuremaks siin, et siin silmad näeksid midagi äkki, nii. Ja brauseri suurus on paigas ja siis paneme selle protsendid ka, seitsekümmend viis äkki või? Sada. Okei. Ja Mubla vaade Google'il, okei, nii, continue, nii. Vist, et Mublas on siis meil selle võlu, võlukepikese, võlukepikese märgike, kelle Google com ja siin, kui otsima hakata, on siis põhjatäht on luubi kohal, on siis Google'i otsing siis I režiimis. Ja põhimõtteliselt siin saab kohe nagu paugust nagu I-d kasutama hakata. Nagu januga kraanist vett jood siin festivalil, otsid, kus on veekraan need pudelit täita, siis Google'is kohe lähed nagu sa ei pea sisse logima, mitte midagi nagu eriti tegema. Et see on kõige kiirem viis, et siis Google com ja siis on siis AI režiimis kasutada ehk siis uuesti tagasi minnes mul Google com, mobiilivaade, loop on siin. Ja vajutate siis põmm, sest läheb siis I režiimi ja siis ongi I režiimis. Siin saab siis põhimõtteliselt kõike, kõike küsida, et mis, mis teil siis nagu väljakutse on. Ja teine variant on siis meil jah, mingisugune AI rakendus, noh, mina kasutan Copilot. Et Copilot'id on siis sõnumi, sõnumi kirjutamine siinsamas, noh, ma teen seda korraks telefoni, et siia ma saan siis nagu sisse toksida, aga mis siis, see on siis nagu see tööriist, mis võiks valmis olla, et kui te nüüd on AI rakendustelefonis, kasutage seda, kui ei ole Google com ja siis vajutate loop, mille peal on Põhjatäht ja kes on väga hädas, siis tõstke käsi püsti, ma tulen. Lohutan teid kõrvalt. Leiame ja või siis või naa, teil on mingid nutitargad naabrid ka, et kes aitavad teise eestlase hädast välja. Siis nüüd on, nüüd on see hetk, kus aidata eestlane hädast välja. Aga siis on nüüd ka see probleemi saite kirja ja, ja siis nagu toimub siis AI abil nagu probleemi lahendamine. Ja siis noh, ma ei näinud, kuidas inimesed hakkavad AI-d kasutama kuskil seal kodukontoris, et nagu tere hommikust või kuule, mul on sihuke väike mõte ja siis hakkavad nagu noh, A üritab siis nagu, nagu aru saada inimeste käest vahelduva eduga. Aga mis on nagu siis probleemiks on see, et, et need nagu paljud, päris paljud AI tööriistad on siis ehitatud selle peale kahjuks nagu kommertsi mõttes, et te saaksite neid dopamiini lakse nagu heast kommikesest ja nad siis ei saa ei nagu põhimõtteliselt lahendada, hakkame kohe tööle ja noh, mida iganes sa seda sisse annad, oma selliseid nagu vajadusi, hüpoteese, siis kahjuks on nagu AI mudelid on siis sind rõõmustavaks ehitatud ühe, ühe lihtsa eesmärgiga, et sa noh, kui sa kuutasu selles paketis oled, siis jumala eest ei loobuks. See tähendab sihuke nagu hea, hea tuju tekitaja. Aga teistpidi noh, seda nimetatakse niisugune nagu üldine nagu konsumeralism, aga teistpidi see, et okei, et sa tead, kuidas keelemudel töötab, et see nagu päriselt siis panna oma reaalset probleemi lahendama, siis on siukene kolme, kolmelõiguline loits nagu Harry Potteri filmis. Et selle te võiksite endale. Mõte on siis sellest, et teil see probleem oli teada. Ja kujutage ette, et te saaks probleemi lahendamiseks palgale võtta kellegi endale tööle nagu uus kolleeg, mingi ametinimetusega, tehnik, assistent, toruparandaja, projektijuht, mida iganes, eks ole, sa annad talle rolli, okei. Ehk siis mitte sa oled mingis ametirollis näiteks noh, oled mingi talu renoveerimise projektijuht või oled mingi, mingisugune juriidiline nõustaja. Et sa annad sellele AI-le kohe alguses selle rolli nagu üli-ülioluline. Mitte see, et mina olen, vaid oled t-tähega. Ja kuna see probleemi saite ennem kirja, siis siin on nagu see loitsu mustand, et ma tahan aitab mind mingi aktuaalse probleemiga, et te saite kirja, et probleemiks on bla-blabla. Ja te võite taustainfoks siis mõned laused juurde anda. Lisaks selle probleemile noh siuke kaks-kolm lauset, et noh, taustainfoks, et millest jutt käib, on ju. Ja, ja mis on siis oluline, on see, et siis te ootate AI-lt lahendust. Aga mis on nagu inim-, see on täiesti okei, et inimesed ei oska seda probleemi nagu, nagu ära sõnastada ja, ja siis kuidagi mõnikord juhtub see, et see nagu jääd AI-ga nagu pool tundi, tund nagu aeg, aeg kaob ja saad nagu AI-ga juba, et tulud, kulutanud mingi terve tunni nagu lobisemisel ära. Selle asemel, et võib-olla AI kasutada nagu koonduvalt, et siis nagu veerand tunniga on tulemus käes. On ju, käsi püsti, kellel on mõnikord AI-ga liiga kaua läinud nagu arutamiseks on ju. Ja siis ongi see, et siis ei, ei kasutada, siis nagu öeldakse, nimetatakse koonduvalt prompt'imist, kes tahab, võtke istet ja mul on siin mitmeetapiline koolitus, et te mingis etapis saate nagu edasi kaasa teha. Et istuge julgelt maha, võtke pastakas paber ja, ja, ja, ja naabrid saavad ka öelda, istuge meie naabri lähedale, ta ütleb, et küsige, et mis toimub ja siis, kas saate kohe pardale. Aga nüüd on needsamad kolm tekstilõiku, et ta on mingis rollis, kelle te siis nagu palkasite appi endale mingi päris tööroll. Ja siis ütleb, ma tahan, et see aitab mind mingi probleemiga taustainfoks ja siis enne alustamist intervjueeri mind ja esita mulle viis olulist avatud küsimust ja ma ise ütlen niimoodi, paneks siia lõppu isegi ühekaupa nii ehk siis, mis siis toimub, on see väga pikalt ei süvene, ei lähe teemasse, aga kuidas AI agendid toimuvad? Me tegelikult hakkame sinna nagu agentide poole minema. Nemad töötavad siis nagu see instruktsioonide või juhiste peale ja täna näiteks kõige võimsam siin AI mudel väidetavalt siis, et Claude näiteks, laude viis, siis tema ka töötab siis nagu skill'ide instruction'ina ja me ja seal on siis ühe skill'i kirjeldus, mis nagu AI juhisteks nagu tehakse või siuke nagu AI oskus on kuskil tuhat kakskümmend neli märki, mis laias plaanis nagu pool A4-ja. Nii, ja kui ma ütleks, et täna seda probleemi ära sõnastasite, see on võib-olla üks lause, on ju, kõik said aru? Teie probleem on võib-olla üks lause, võib-olla see, et te nagu laiendasite oma probleemi, see on siis võib-olla nüüd kolm lauset, neli lauset. Nüüd oleks vaja kuidagi A- jaoks enam-vähem mingi pool A4 sisu, et seda probleemi normaalselt lahendada. Ja kõige tõhusam viis on see, et ta ise küsib juurde nagu puuduva info toetudes sellele, mis te juba siis nagu sinna probleem on, taustainfoks on ja siis ta küsib juurde ja siis saab AI, nagu enam-vähem selle, selle poole, pool A4-ja teksti kokku, millega siis nagu probleemi lahendama minna. Mis, kuidas ta ei tee, siis juhtub see, et ta ise valib nagu juurte küsimise rajad. Ja ta võib nagu väga oluliselt teemast eemale kalduda. Aga meie tahame teda nagu koonduvalt suruda aina rohkem siis nagu probleemi lahendamise poole. Ehk siis võtame nüüd järgmised selline viis minutit, te saite ennem oma probleemikirja, no mingi väljakutse, mis teil siis enne puhkusele minekut või nüüd puhkused naastes sihuke tõenäoliselt kaks-kolm tööpäeva on vaja noh, mingi niisugune suurem probleem, mis on nagu painanud, kas see on siis, ma ei tea, eramõttes või töö mõttes. Et siis selle peale mõelge ja proovige seal parempoolse, oled mingis rollis, kes tahab, võib pildistada, et ta saab nagu teksti lähemalt lugeda, kes kaugele ei näe. Ja proovige täita ja nüüd see viimane lõik, jätke nagu sõna-sõnalt samaks, on ju, et see lõik, lõik jääb nagu sõna-sõnalt samaks. Et võtame selline viis minutit ja teil on probleem, oli ennem olemas, mis niisugune tööalane väljakutse probleemiks on bla-bla-bla, on ju. Siis võtate selle, selle konteksti ja, ja vormistate ära, et võtan viis minutit aega rahulikult ja telefonid välja ja. Ja veel kord, kes, kellel on AI äpid olemas, siis seal telefonis kasutage neid ja kui ei ole, siis veelkord, et lähete Google'isse. Meil on siis Google'is on veel kord Google Com on ju, kes nüüd ühinesid ja siin on luubikene, millel on Põhjatäht, nagu otsingusse läheb sisse, siis on kohe nagu AI režiimis hakkab otsima. Sa ei pea nagu kuskile sisse logima keminiid kasutama, et kohe läheb käima. Ja noh, ütleme mingi tervisemuresid ärge sinna sisse doseerige või siis ämma päranduse suurus number, aga selline mingi üldisem probleem, et ma ei tea, seal. Võib-olla on mingi koostööprobleem kuskil osakonnas, suur organisatsioonis, et noh, kunagi ei tea, mis see võib nagu olla. Et siis viis minutit aega teen suureks uuesti. Nonii viimane minut saigi täis ja siis võtan, võtan nagu selle harjutuse kokku, et mis, mis tegelikult edasi hakkab toimuma, on see, et meil siin koolitusel ei ole aega, aga siis te nagu nüüd umbes niisugune kümme minti veerand tundi siis vastate nagu ei küsimustele. Ja mida siis saab teha, on see, et see AI peaks siis korjama kuskil siukse poole A4-ja nagu jagu siis nagu taustainfot ja teksti kokku. Mis probleemi nagu teraviku moodustab väga selgelt talle, ta saab siis kohe nagu ühe plaksuga nagu lahenduse ära anda. Ja minu koolitustel on teinud, et siis see lahendus, mis siit välja tuleb. Noh, ütleme niimoodi, et sihuke kaheksakümmend, üheksakümmend protsenti on nagu, ongi olemas ühe pauguga tehtud. Ja siis põhimõtteliselt see tähendab, on see, et võtate oma mingi Wordi faili lahti ja veerand tundi kavandate oma seda prompt'i. Veerand tundi vastate Pronti küsimustele ja teil on poole tunniga mitme päeva mingisugune suurem mingi teema nagu, nagu noh, laua, laualt maas nagu ära lahendatud I poolt. Et, et see on nagu see tõhus viis, selle alternatiiviks ongi see, et siis inimesed noh, kõige, kõige kurvemad sündmused on see, et kui inimene kulutab viiskümmend minutit mingi juba AI-ga chat'imisele ja AI läheb nii põõsasse minema ja teda on nagu suht keeruline tagasi rajale saada, sa hakkad nagu uuesti nullist pihta. Kes, kes on kogenud siukest jama on ju jah, et selles mõttes ongi see, et siis on nagu teadlikud ja siis see teadlik koondub prompt'imine on siis veel kord siis IO assistentide ja agendsete töövoogude ehitamiseks see agent käis siin nagu, nagu erineval viisil läbi. Et noh, minu käsitluses on ikkagi, agent on kratt, kes teeb mingi töö ära, mida sa ise ei viitsi teha. Kasvõi iga esmaspäev kell üksteist. Et siis ma nagu ütlengi, et noh, et ja siis nagu A ja assistentides moodustatakse siis nagu agentseid töövoogusid, sest me räägime selle nendest agentidest, millest siis eelmised esinejad siin laval siis rääkisid ka. Ja nüüd, kui hakata jah, tõesti juhiseid andma AI-le, siis kindlasti on oluline see roll, probleem, mida ta lahendab, probleemid elanikuna nagu taustainfot anda ja siis ta korjaks nagu kriitilise taustainfo juurde. Et see on nüüd see, see, kas me teeme nüüd väga lihtsa asja, et mul on mingi vanatädi pärandatud talu renoveerimisprojekt või, või teil on mingisugune konteiner laevade, tarneahela nagu ülevaatamine, et siis see kategooria mõttes nagu ei ole vahet, nagu, nagu noh, nagu, nagu mingisuguse assistendi või agentse töövoo ehitamise sisendiks, vaid küsimus, et teil on dokumenteeritud, et mis probleemi ta peab lahendama, mis taustainfod on olemas, dokumentatsioon jääb alles. Ja nagu ma ütlesingi, et nagu Euroopa AI direktiiv, mis tuleb ka välja, et see on üks printsiip, on see, et sul on AI suurkeelemudel on platvormist sõltumatu, et kui see on teil kuskile Google Docs'i või mis iganes noh, sellise agentse tegevuse nagu, nagu tekstina kirjutatud ja te üks hetk täna kasutate Cloudit, järgmine kasutate Copilot'it, siis ühest süsteemist teise kolimine ei ole nii suur peavalu, kui teil on ära dokumenteeritud. Mida, mida assistendid teevad ja milliseid agentsed töövoogusid on plaanis esitada, aga sinna me jõuame varsti, et, et selles mõttes on, saite, see on, see on hästi oluline nagu retsept, et mõista, et seda rolli, probleemi taustainfot ja info juurde, taustainfo juurde siis küsimist. Ja isegi on niimoodi, et võib viis küsimust ära küsida ja teil tundub puusatundega, ta küsis mingit valesid asju. Siis, siis ütleb, küsi mul veel viis küsimust. Siis, siis ta küsib mingi valikvastuse, et anna mulle numbreid, et palju seda oli, palju todased nagu triviaalsed jah-ei vastuseid, mis küsi mulle avatud küsimusi viis tükki veel juurde. Et, et niimoodi saab nagu AI-d nagu nõuda ja nõuda, et ta siis nagu ja siis, kui lõpuks see info on koos, et siis ta, siis ta nagu piisab, piisavalt nagu taustainfot, et ma võin siitsamast tegelikult öelda kohe, et tee see, tee mulle näiteks Cloud'e skill, nagu--- töötan, on ju, tee mul Cloud skill sellest, sellest asjast põhimõtteliselt, et, et see, et see on väga, väga lihtne. Nii natuke kiiresti kappan üle sellised tüüpilised kontoritöö teemad, et selle koolituse raames ka, et niisugune nutikam kontoritöö ja siis jõuame siin nendele AI assistentide agentsete töövoogudeni ehk siis see oli siis nagu põhimõtteliselt hetkel noh nagu AI assistent, mida korduvalt kasutatakse iga nädal, toitub täpselt samasugusest struktuurist, nagu me eelmises harjutuses harjutasime. Aga põhimõtteliselt sul on siis kontoritöötajal, võib-olla tõesti siuksed teemad nagu koosolekute planeerimine, dokumentide vormindamine, arhiveerimine, e-kirjade saatmine, sorteerimine, mingi lobi tegevus, veenmine, noh siuksed kõik nagu. Et siis näide on siin, et lühike kokkuvõte homsest meeskonnakoosolekust, lisajäreltegevused, rmista see professionaalseks e-kirjaks. Et siin ma slaidi lõpus on veel linke nagu mitme, sajakonnale nagu kontoriteemale, aga kiiresti käin läbi, et näiteks ärianalüütik, andmeanalüütik. Andmeanalüüsi tulemuste raporteerimine ehk siis üks asi on see, et ta teeb näiteks teaduslikku tööd, aga teine on see, et näiteks teeb võib-olla, ma ei tea, vähem, vähem teaduses olevatele sponsoritele selle tulemuse söödavaks, siis see perspektiiv täiesti nagu muutub, et sa pead nagu näiteks I- kasutad, tee see, et kümne aastane laps saaks, eks ole, ilusasti aru. Ja trendide visualiseerimine näiteks, et analüüsi kvartali müügiandmete aruandeid koostöökokkuvõitlike aruanne ja tuues esile siis trendid ja soovitused, siis näide on näiteks juhi abi puhul. Näiteks siis juht, juhtkonna ajakava haldamine koosolekute protokollid, kliendisuhete koordineerimine, kliendisuhtluse koordineerimine. Et väga palju on siis nagu kommertsettevõte, kes toob purgisuppi kuskilt või beebitoitu kuskilt Itaaliast või sul on riigiasutus, kes siis omab partnerlussuhted teiste riigiasutustega, et noh kes on kellele klient, kes on tarnija, kes infot vajab, et tegelikult see, see käib juhi abidel igatpidi läbi. Aga jällegi, et näiteks päevakava loomine on nagu lihtne asi. Tegevjuhi näide või siis tippjuhi näide. Strateegiliste otsuste langetamiseks taustainfo analüüs, turuinfo ja konkurentsi analüüsi tegemine, sisemiste memo- ja teadaannete koostamine, näiteks näide on kirjuta lühike memotöötajatele selgitades firma USA tegise suuna peamisi eesmärke või millegipärast ka riigiasutuse oma, vahet ei ole ja kuidas igaüks saab kaasa aidata näiteks on just augustis väga palju riigiasutused teevad neid ka suvekoole ja, või noh, jutumärkides siukesi suvepäevade moodi asju. Et, et siis seal on nagu üsna tavaliselt käib see läbi. Või siis projektijuhtimine. Noh, projektijuhtimine on lihtne, välja arvatud, et projektijuhtimine on nii lihtne nagu rattasõit välja arvatud ratas põleb, maailm põleb, kõik põleb. Aga ikkagi projekti planeerimine ajakava jälgimine, riski eelarve analüüsi nagu aega teha, osapoolte suhtlus, dokumentatsiooni. Promti näidet projekti kick-of dokument, mis sisaldab eesmärke ajajoont vahetapp ja põhiosalejaid. Roll ja riskide analüüsi. Et käsi püsti, kes on osalenud projektikoosolekutel, mis on väga segase infoga käima lükatud. Valdav nii, siis, siis on mu jutt adekvaatne, ma arvan. Finantsassistent, raamatupidamisasistent, arvete sisestamine, arved, kulud, maksete jälgimine, kulukontroll praegu tõi ka siin LHV pangal on, eks ole, AI liidestust näiteks olemas, et saad nagu väikeettevõtjatel rohkem automatiseerida. Kuluaruannete kontrolli ja eelarve ülevaateid ja prognoose, et, et mis ma tahtsin nagu välja tuua, et, et mida mõeldakse, et see AI teeb sellise kognitiivse nagu raske töö nagu inimesel ära ja inimene jääks rohkem selliseks näiteks nagu unistajaks, kontseptualiseerijaks ja siis AI tehtud, siis tulemuste nagu kontrollijaks, kontrollpunktidest, seesama AI direktiiv, mis jõustub. Tegelikult tahab, et inimestel oleks väga palju noh, AI kiirendab mingit töövoogu, näiteks tee mingi analüüs ära või ma ei tea kavanda asutuse suvepäevad. Aga et inimene siis nagu otsustuskohtades on alati juures, siis nagu analüüsib, kontrollib ja otsustab siis kriitilise mõtlemisega nagu inimene juures. Ehk see jutt, et AI võtab meie töö ära, et ma nagu seda juttu vähemalt, vähemalt Euroopa direktiivi järgi ei tohiks HI tööd ära võtta, sest seal on siis noh, me räägime siuksed väiksematest, ütleme siis assistendi töövoogudest, mida inimene peab üle kontrollima ja me räägime agentsetest töövoogudest, mida inimene peab üle kontrollima, ehitama, kontrollmehhanismid, mis ei ole haiga tehtud tihti, vaid on tehtud algoritmilise kontrollimisega. Et selles mõttes ei, ei võta see AI nagu selles mõttes täielikku inimese tööd ära, vaid võtab siis võib-olla mingit, võtab võib-olla nende töö ära, kes võib-olla vaid ei oska kasutada. Aga natuke need asjad, mis ma rääkisin. Te istute siin siin kahekesti kolmekesti. Et need, kes istuvad kolmekesti, et lihtsalt paremal ja vasakul olevatest inimestest teha niisugune väike vestlusgrupikene, et korraks arutada sihuke neli minutit. Kus te näete potentsiaali nagu AIs kasutamiseks nagu igapäevatöös, mida pole veel olete kuulnud, näinud, keegi on teinud näiteks, milliseid tegevusi korra nädalas, korra päevas minna osa ajast kulub rutiinsele tekstitööle näiteks ja kas me saaks midagi availab delegeerida, et siis sellised naabrid või kolmikud, et lihtsalt sihuke kolm-neli minutit võtame aega, et, et teadlikku ka, et üks inimene räägib üks minut jutujärje teisele ja kuulate, et siis korraks sihuke, võtame kolm minti lobisemist. Et mis, mis töölõikusid, et mis tegevusi korra nädalas päevas, rutiinsed tekstitööd? Kas midagi saaks aidata ka? Jah, mingid naabrid, kolmikud, paarikesed, moodustage seal, kes kolmekeste reas istub, saab paremalt vasakult võtta. Käsi püsti, kes on nõus võib-olla seda grupi mingeid tulemusi paari lausega jagama, lihtsalt selline, ma ei tea, mingi mõttekohta või imestamiskohta või murekohta või mida iganes, kõik sobib. Me oleme Arvamusfestival, me ei ole siin mingi, mingi vaikuse festival. Nonii, see on siis mikrofoni sisse. Võtke. Et siis siuke kaks lauset, et mis teil tundus, mida te kuulsite või mingi murekoht või noh, siis püsti pikali, kuidas keegi soovib. Kas mind on kuulda, jah? Nüüd tahab arvamusfestivali arvamus. Need Daisist ja meil tuli põhiteemad, üks on selli- või sai aidata email'e joru, mis sisse tuleb, paremini sünteerida, sünteesida. Et ei pea neid ükshaaval ise läbi. Nüüd tuleb seitsmendate mikrofon. Väga hea. Juhe käes ja saab tantsu. Kõla, kõlarist eemale. Nii, ühesõnaga, et AI võiks aidata siis puhkuselt tulnul näiteks kogu selle email'i, email'id paremini läbi, kiiremini läbi lugeda ja sünteesida. Ja teine, millega tõenäoliselt enamus siin on kokku puutunud koosolekute protokollimine ja, ja nendest siis nagu olulise tähtsama väljatoomine. See on küll päris keeruline, sellepärast et noh, kuidas siis ikkagi AI saab aru, mis asi see tähtis on. Aga kui seda saaks teha inimese asemel AI, siis sellest oleks ka tohutult juba ajavõitu. Nonii meil on juhe- juhtme pikkust jätkub veel, ma vaatan, kui pikalt see läheb, kuni see ära rebib. Nii keegi veel, võib-olla siukest tulemust, mis grupi, mingi tulega, jah niisugune nagu imestamise kohta, murekohta, võimaluste kohta kõik loeb, meil on Arvamusfestival ikkagi. Tervist, ma esitasin EIA ülimalt ambitsiooniga probleemi. Kuidas lahendada Eesti Vabariigi ATH ala diagnoosimist ja see tõi mulle välja võrdlus statistika põhjamaadega, kus vahe on isegi kümne või viieteistkordne ja mainis, et peaks riskigrupp sõel testima perearstide juures, kuna mõju kogu rahva tervisele on nii suur, see on lühikokkuvõte. Ja suurepärane, väga hea probleem, väga võimas probleem, jah. Keegi veel tahab jagada nagu imestamismure kohta, väga heietame, ärge jääga, aga niisugune paari lausega. Ma vaatan, kui pikaks see läheb, ootame siit üle laste vahelt läbi ja. Ma ütleks lühidalt selline mure jäi üles, et tegelikult see sisestada see, et ta näiteks mul aitaks oma tööd paremini, kiiremini teha, minu aega kokku hoida, et see, et ma peaksin ise kõigepealt siis vot sellesama sisendi andma või selle, kuidas selle nimi oli, kohe vaatan, tähtis. Juhise. Taustainfo. Et ma arvan, et minul viieteist minutiga, ma pean ise kõigepealt hakkama surfama rohkem ja, ja siis leidma kõik need variandid ja siis alles nagu. Et see ei lähe vist viisteist minutit, et ma mõtlesingi, et see on selline. Küsib sul konkreetselt viis küsimust ja sa vastad nendele väga konkreetselt paari lausega oleks nagu šanssi või? No ütleme jaa, kuna see on see suurem ala, et ma pean selle eriala nii-öelda ära kaardistama või mingi noh, et see taustainfo oleks tal sealt võtta sealt, võtta sealt võtta, sealt, arvesta veel seda ja seda ja seda. Et see on nagu see, aga no see tuleb ära teha ja hiljem on lihtsam äkki. Ja taustainfoks saad ka dokumendi kaasa anda, kui sul see. Paketis tavaliselt saab dokumendi kaasa anda, siis see on ka juba taustainfoks. Aga aitäh, oli kasulik. Kellelgi veel oli mingi murekoht või ahaa või ohhoo või midagi sellist. Mina võin oma kogemusest siia kõrvale öelda, et mina tegin omale ühe sellesama nii-öelda krati. Ja selle tegemiseks läks seitse tundi. Aga nüüd ta hoiab mul päevas ikka päris palju tunde kokku. Ja aastas ka siis? Jah, nii et alguses see esimese krati tegemine võtabki aega, aga pärast see, mis ta tagasi annab, on päris suur vahe. Just, aga algretsepti mõttes roll, probleem, taustainfo, see nagu loogika klapib sellega. Mina kasutan jah natukene teistsugust lähenemist rohkem. Mis see lähenemine on? Minul on rohkem see AI-ga vastamisi mõtete põrgatamine, sealt hakkab siis noh, mul on probleem, eks ju, hakkame koos seda lahendama ja pisitasa minema sealt. Ja siis selle prompt'iga koos kogu aeg uueneb see kratt, siis jälle saab midagi muudetud, siis me jälle katsetan, siis tal tuleb õige vastus, ei tule õige, siis jälle küsin ta käest, et mis ma saaksin paremini teha, et sa annaksid mulle vot sellise vastuse. Ja sa hoiatada projektis rohkem, et tal see mälu jääks kogu aeg. Jah, just okei, nii saab ka, jah? Väga hea, nii panen siis seitsmendate mikrofoni ära. Mikk kõlar just läbi. Nii. Et siis, milleks teid need kollased postitid siin on, kes siia juurde tulid, võivad ka toolile istuda täiesti puhta lehe pealt harjutus. Et kollased postitid paberil on siis kuue kuni kaheksa sammulise tööprotsessi selline kaardistamine. Okei. Ja mõtleme sellest tööprotsessist, mõtleme mingist nami-nami retseptikogus mingist piruka valmistamise retseptist, eks ole, jahu, muna, piim ja suhkur ja nii edasi, eks ole. Sul on nimekiri nagu koostisainetest ja sul on nimekiri sammudest, mis sa pead tegema, on ju. Et kook valmis saaks. Sa midagi sa ei saa ennem panna, kui sa pead midagi panema. Täpselt samamoodi on ükskõik milline protsess on minu jaoks sellise küpsetamise retsepti peale ma olen teinud politseiuurijad töölaua, disaini, kiirabimeedikute iPad'i rakendust, mingit Selveri skännimisäppi. Kõikidel on jah, seal mingeid tuhandeid kasutusjuhtusid võib-olla, aga tegelikult kõik kasutus või noh, probleemid saab nagu kirja panna põhimõtteliselt kuue mõjusa sammuga, et mis, mis nagu toimub, okei ja tavaliselt seda kõige lihtsam on kirja panna on see, et siis, et kui teil on mingi protsess, et protsess algab kuskilt ja protsess lõpeb kuskilt ja seda lipikut, mida te siis saate siin kasutada siin natuke sellise tsirkuse mängu või noh, sinka-vonka tsirkuse mäng, eks ole, sinka-vunka režiimis nagu läheb, et vasakult paremini ülemi rida ja siis on alumirida ja siis oleks nagu aega mõelda. See võib olla seesama probleem, mis teil ennem oli. Aga selle probleemi siis mõtlete nagu, et kuidas te nagu protsessi kontekstis, kus ta asub, mis enne seda probleemi toimub, mis peale seda probleemi toimub, võib-olla see probleem on protsessi alguses, võib-olla see probleem on protsessi lõpus. Et panete see protsessi kirja. Ja selle, mis selle harjutuse mõte on see, et siis me mõtleme, et kus kohas seal, kui suudate see protsess sinna kirja panna, selle ussi, mis kollased lipikud samamoodi nagu siin on see, see näidis, eks ole, pastakaga paned selle ussi endale kirja, siis sa tõmbate kasvõi ringi ümber, et või siis mõne kommentaari panete, et mida võiks nagu AI-ga teha selle protsessi sammuga ja tegelikult öeldakse, et, et see protsess hakkab omama nagu, nagu assistendi nagu osasid. Ja see, ja kui see protsess nagu AI-ga nagu pärast, nagu agendiks ehitatakse, siis see ageent annab töötama nagu agentse töövoona. Saate aru, jah? Et võtad kõigepealt protsessi juppideks lahti ja mõtlete, millises sammus AI võiks nagu aidata korduvtegevustes ja pärast te vaatate seda protsessile otsa, kui potentsiaalset agentset AI töövoogu. Nii, viis minutit jälle. Et kes tahab endale telefoni seda nimekirjana teha minugi pärast, kes on siin mingi digi-diginutipluti võib teha Notes'i rakenduses või Google Keepe'is või Google Docs'is selle seda nimekirja stiilis või kes tahab, siis võtke see kollane lipik, pange põlve peale või nutitelefoni peale kirjutusaluseks ja tehke niisugune, sihuke stagurpidi S ja siis need sammud kirjas. Siin on näidis, on lihtsalt on tüüpiline asi, tuuakse maale ma ei tea beebitoitu. Espellegrino mineraalvett Itaaliast, sest tüüpiline maaletoomise teema, et sul on seal tarnijal on tooteuuendus, SBle Griinod on virsiku maitsega. Kunagi pole maailma ajaloos seda olnud, eks ole, näiteks. Ja siis on Danja andmed uuenesid, näed virsiku maitseline, uurid, et kas Eesti turul läheb vaja seda, siis pirsiku maitseline tooteinfo siis e-poodide jaoks ära lokaliseerida. Guugeldamise optimeerimine ja AI otsi optimeerimise ette ettevalmistus korduma kippuvate küsimustega pildi ja meedia kohandamine, selle virsiku maitselise Spelegrino, Selveri lettidele jõudmiseks, turundussõnumit sotsiaalmeediasse, nüüd on meil äge Espere Grina ja siin Taukar tantsib sellega muusikavideos. Siis on kõigi andmete õigekirja kontroll proofreeding ja siis andmete sisestamine e-poodidesse süsteemidesse, tooteinfohaldusesse igale poole. See on näidis SBL Greenho maaletoomisest või mähkmeid või püree või autod või Covid näomaskid. Et pange enda ja te see samm võiks olla selline kuus kuni kaheksa, nagu tavaliselt ja alustage, et lõpuks, et mis on see protsessi lõpp. Ja suured mõjusad sammud ja tavaliselt öeldakse, et see, tihti see mõjus samm on niisugune noh, toimub korra nädalas stiilis asi näiteks, kui on mingi sihuke pikem protsess, näiteks mingi menetlus või ma ei tea, korra kuus, korra nädalas korra kuus on nagu piisavalt hea samm. Nagu suurem protsess nagu tarneahel näiteks. Viis minti jälle aega. Nii tundub, et vist inimesed vaatavad vaikselt paremale-vasakule, siis on oma ülesandega valmis saanud. Hea sensor, okei, aga siin see, selle töötoa kirjeldus, siis lubas ka seda, et ma näitan ühe nagu AI assistendi loomise ka teile, et tegelikult, kellel on mõni tasuline chat-ipi teel või tasuline tööandja---. Mida te saate autenticator'iga sisse logida, on kaasas, või on isegi Cloud'e või millegipärast ka geimini tasulised. Et ma teen ühe väga sellise nagu lihtsa nagu AI assistendi ja siis mõte ongi, nagu ma ennem rääkisin sellest, et, et alguses tehakse nagu, nagu AI assistente korduvkasutuseks, et põhimõtteliselt mingi AID, mida te hakkate nullist iga nädal tegema, on ju, näiteks sama teema nullist hakata uuesti uuesti hakata jaurama temaga, uuesti hakata küsima siis peas peaks nagu krõks käima, et kuule, aga sellest võiks I assistendi teha. Ehk siis täpselt sama esimene harjutus, mis me tegime. Noh, mingi probleemi lahendamiseks toimub sul iga nädal või iga kuu ja tegelikult seda võiks nagu iOS-istendist läbi lasta, et, et, et siis ma näitan siis siukse lihtsa nagu I assistendi, mida kontoritöös väga tihti läheb vaja. Ja tihti ongi, kui ma olen ise disainer ka siin vasaku jalaga, ehk siis disaineri nagu roll on ka nagu info, nagu väga keerulise tehnilise asja nagu lihtsaks loetavaks tegemine. Ja üks selline trend on see, et siis AI-ga saadetud email, email'id ja mis AI-ga tehtud email'ide häda on see, et ta kirjutab rohkem nagu vahtu. Ja mis nüüd olukorras on see, ma võtan nagu telefoni välja, kolleeg saatis meili. Ma vaatan, et ma olen abipositiivne, see on AI-ga kirjutatud email, ma ei pahanda seepärast, ta vastutab selle info saatis mulle. Aga mida ma näen oma telefonis, sest ta meili nagu kerin ja kerin ja käsi püsti, kes tunneb juba, et peale kahte ekraani kerimist enam ei viitsi edasi lugeda, las ta hallkokkuvõtte teha. Noh, ja käsi püsti, et selle leevenduseks võiks olla, et need sellised info ja otsustamise e-mail'id võikski olla paar ekraani kerimist mingite linkidega käsi püsti, kas tundub, et see on mõistlik. Vot siis järelikult, kui mul on mingi keeruline tekst või info, et siis selle nagu söödavaks tegemine, et siis see kaks ekraani kerimist mobiiltelefoni maailmas on viissada märki. Okei, pool A4 on umbes tuhat ja niisugust A4 on kaks kuni kolm tuhat tavaliselt ja siis ma siis näitan siis Copilotis, kuidas siis selline väga tihti kasutatav tööriist on nagu tekstide lühendaja emaili saatmiseks. On ju, tundub kasulik asi või? Tekstide lühendaja emaili saatmiseks ja selle nagu näitena, kuidas ta valmis ehitatakse ja see töötab täpselt samamoodi chatchipitis. Ja siis koopiletis ja, ja mismoodi puhul on see, et kui sul on see Microsoft 365 nii-öelda pakett, mis on turvapilves juba, siis sa saad teha AI assistente, millele faile ei saa kaasa anda ja Microsoft tahab kakskümmend kuus euri kuus juurde saada, et saaksid siis AI assistendile teabevaraks anda failid või sharepointi kaustad, mis iganes. Aga, aga põhimõtteliselt juba tasu, tasuta selles mõttes Office paketiga, mis tuleb siis koparates on nagu I assistente luua. Et see on nagu väga-väga hea asi ja see, mis minu meelest hakkas alles selle aasta alguses tööle. Et varem pidi raha selle eest maksma ja istub ikka raha selle eest maksta ja põhimõtteliselt absurdne olukord, inimesed maksavad kakskümmend euri kuus mingi funktsionaalsuse eest, mis on tegelikult neile tööandja koopaljatis nagu olemas. Nii et teen koolitusi järjest, inimesed nagu Jeesuse mingi sotta juba kulutanud viie kuuga asja peale, mis on, tööriist on olemas. Olgu, aga ma siis teen nagu väikse demo, et kellel on nutitelefon, võiks, võib nagu kaasa ukerdada, kellel on mõni chat-i--- on siis see funktsionaalsus on custom GPT. Ja Copilot'is on noh, nad nimetasid agendiks, nagu siin Hendrik Roonemaa ja siin Linnar Viik ja kõik siin laua peal teeme siis Eesti kõige agentsemaks Eesti rahvaks. Ehk siis tegelikult koopalletikäsitlusesse agent ongi nagu see AI assistent, natuke suuremaks veel, et äkki midagi näeb. Custom GPT on chatchipitil? Gemid, jah, jah, ja siis sul on jah, skill'id on põhimõtteliselt no siin Clode, Clauda ka olemas, aga noh, põhimõtteliselt skill'ide ehitamine nagu Cloud- rohkem. Et noh, see skill nagu siis laseb mingi tööülesande läbi, okei, aga et uus agent, coopilotis siis ehk siis see on nüüd tasuta, tasuta selles mõttes, see ei ole tasuline koopilet, see on siis see, mis on, mis ta on, mingi seitseteist eurot kuus, Microsoft kolm kuus viis tavaline korporatiiv Word, Excel Powerpoint nagu pilve, pilve, pilvepakett ja see on turvapilv, on siin vähemalt on see vapike olemas, et mul on ettevõtte andmete kaitse, kirjuta midagi tagasi sinna nagu AI poole, teistes AI tarkvarades tuleb seadetes kinni keerata, ära treeni, ära saada andmeid peaks nagu kinni keerata, aga siin on vaikimisi kinni, et Microsoftile selle eest respekt. Ja nii uue agendi loomiseks siis ma jätan selle mingi temaga vestlemise abil nagu sammulaadmise vahele. Ja ma lihtsalt räägin, et, et kõige olulisem nagu agendi või assistendi kavandamiseks on see, et sa teadvustad, et tal on üks ühene kast juhiste andmiseks. Ja üldiselt muu asi on mingi teabevara või selle assistendi metaandmed siis nagu nende registri pidamiseks, et noh, stiilis leiad üles oma asja, et tegelikult see kogu trall käib nagu instructions ümber ja täpselt samamoodi on see geminiil täpselt samamoodi on ka teistel. Ja instructions puhul mina ütlen talle, et mina olen, tema on mul tekstide lühemaks tegija. Nii, tema on tekstide lühemaks tegija, okei. Ja ma ütlen, et see pealkiri, mis ma annan talle ja see, mis ma kirjelduse annan talle, see on registri pidamiseks mulle, kui meil on sada assistenti ehitatud ja ma leian üles, mille jaoks see oli, mis ta tegi, ma ei mäleta, eks ole. Et see ülemine plokk on nagu riistagi pidamine, siis ma ütlen registri pidamine aitab tekste lühendada, eks ole. Viiesaja märgi peale veel parem. Aitab teksti--- viiesaja märgile. Ja siis noh, paneme viis, viissada. Või viissada M näiteks, nii ja siis aitab Texta tekste lühendada. Täpselt custom GPT-ga, chatchiby DSA moodi. Nii, selle, selles cloud-s mul on, mul on eraldi skill, mis aitab skill'e teha, et see on natukene teine töövoog, aga põhimõte on nagu ikkagi sama ja nüüd instruction siis, mis me kõige esimesena täna üldse, kõige esimeses harjutuses kõige esimene lõik oli, mida ma jaurasin siin kogu aeg. Mis sa pead andma talle? Roll, jah, roll, roll ja taust, nii et siis sa oled siis, oled siis kontoriassistent põhimõtteliselt või noh, ütleme siis tekstiassistent. Oled siis teksti toimetaja. Kas teksti toimetaja võib võiks olla ametikoht, kus keegi palka saab käsi püsti, nõus, arvate ju, Arvamusfestival, jah see roll sobib. Oled teksti toimetaja, väga hea. Siis aitad, ütleme midagi aitab, lühendab tekste. Märgini siis eesmärgiga, et, et meiliga saata. Niisugune duaalne käsk talle, lühendad tekste viiesaja märgini. Eesmärgiga, et meiliga saata ülevaatena edasi, siis need, okei, tundub loogiline või? Põhimõtteliselt kui siukse assistendi teed, sa saad seda pärast näiteks Outlookis, Outlooki siis rakenduses nagu esile kutsuda nagu IO assistent ja kui sul on siis tasuline, siis Copilet litsents kakskümmend kuus euri otsas lisaks Office paketile. Ma ei tee siin Microsofti reklaami, et siis chat'i käib samamoodi, aga miks ma teen, kuna lihtsalt see kopilati ökosüsteem on nagu küberturvalisuse mõttes kõige-kõige nagu parem hetkeseisuga nii ja nüüd, mis on nagu väga oluline käiviti, on ju, ennem oli see, et küsi mul viis küsimust. Aga praegu ma näiteks käivituks näiteks, et, et hakka kohe tööle nii kui lisan teksti on ju, ma isegi ei pea ütlema, et ma võtan oma assistendi välja, lisan teksti, see on nagu restrisse paned, saiad teeb ära, tuleb pruunid saiad, on ju, siis ehita neid assistente niimoodi, et nad ja pärast siis, kui teed agentseid töövoogusid nende vahel, et siis üks assistent lõpetab nende failidega, annab järgmisele edasi, on ju, et siis, siis ütleme, et siis hakkad tööle. Nii, lühendad tekste viiesaja märgin, eesmärg on meili saada edasi hakkad töölepe teksti lisamist, mõnikord võib hakata tööle peale faili lisamist, ütleme kas teksti või faili või niisugune. Et mul on roll juhis, mis tegema peab ja käiviti, on ju väga lihtne, kõigil peaks meelde, võite pilti ka teha, kes tahab endale mälestuseks. Ja siis ta peaks mul siin rõõmsalt mõtleb. Create, paremal on plussmärk. Assistent ja nüüd need assist, neid assistente tehakse erinevaid, ütleme, et meil on siis, ütleme siis ütleme Saumixer või mis iganes on nagu üks assistent ja ahi on teine assistent, ahi küpsetab kooki ja Saumixer on see, mis segab kokku, et siis need mõlemad on nagu assistendid, aga siis ma panen Sau Mikseri ahju tööle, et kook saaks valmis, mul on agentne töövoog. Ja nüüd on niimoodi, võtan mingi faili näiteks, viimsi, vaata nüüd valla koosoleku protokoll PDF. Me koosoleku protokoll File. Me leiame mingi koosoleku protokolli, mida on internet täis. Kogukonna komisjoni koosoleku protokoll näete, siin on kolm A4 mingit juttu. Nüüd ma laen selle alla, selle faili, download's kataloogi. Või noh, anname downloads'i. Nii, soovitan Dowloads'i panna, mitte desktopile, et Windowsil sööb teil vahemälu ära muidu. Ja siin on tekstide lühemaks tegija, seda saab ka nupkaga endale ka panna, kui sul on mingi kakssada assistenti ehitatud, siis võib-olla lemmikud top viis paned knupkaga vasakule, ta on juba olemas siin vasakul ja mul ei ole mitte muud tägi ja midagi muud siia vaja toppida, kui see allalaetud dow loads protokoll siia. Fil läheb sisse, on ju. Röstimata saiad röstrisse. Ja siis assistent peaks tegema mulle viiesaja märgilise teksti, mida edasi saate, põhimõtteliselt nimetatakse ingliskeelses nagu executive overview. Noh, sihuke--- ühe ülevaate, lühiülevaade asjast. Valga kogukonna komisjon alustas Vasalemma põhikooli laste võimalikku liitumist avaliku kütuse läbimist, anti ülevaade Pakri valule. Mul tundub see liiga vähe, tegelikult nagu tulemus, nagu ütlesin viissada märki on ju ja ma ütlen, et lihtsalt käsutan jällegi tee poole pikemaks. Mul on tunne, et on nagu niisugust nagu kaks meililõiku või niisugune nagu infot edastada. Käsutad on ju, ei ole mingi palun, kallis sõber, assistent. Põmm, noh, korras käsi püsti, kes tunneb, et niisuguse asja võiks nagu meiliga saata edasi? Onju et see on siis näide sellest ja siis ma ei tea, kas see korraldajad kuidagi seda esitlust nagu jagavad ka, et kellega, otsige mind internetist ülesse, kui on vaja, et ma kuskile LinkedIn-is võin teile siis selle failina ka jagada ja siis on selle agendi loomise need sammud, mida ma tegin. Et, et saatke mulle LinkedInis teade, et ma saadan tagasi teile failina või korraldajad ka saadavad, aga siin on need sammud, mis ma tegin selle assistendi loomiseks. Ma annan Ai positiivne jah, ma aktseptin seda. Vot see on see, kui ta paneks sinna alguses kirja alguses ühe lõigu oma inimliku nagu sissejuhatust kirja lõppu kokkuvõtteks ühe lõigu inimliku sissejuhatuseks ja see koosoleku protokolli sisu on seal vahel, siis ma tõenäoliselt, no kui ma näen seal mingi Estinglish on vahepeal, eks ole, siis ma saan aru. Siin ma ikkagi, ma, ma arvan, et ma kõiki asju ei tunne ära, aga kui niimoodi, et sissejuhatav lõik ja kokkuvõttev lõik on ka nagu AI poolt tehtud, siis ma tavaliselt tunnen ära. Ei, ta teeb ikka seal jääb nagu seda seal on see, et ka sinu, sinu liha nagu noh, sinu, sinu hinge ei ole seal sees, et noh, selles mõttes su kolleegid teavad, et sa tavaliselt räägid kohvinurgas kogu aeg ütled, et ma ei tea, mingi nagu sõna kasutan mingeid parasiitsõnu, et siis tõenäoliselt vaadatakse meedias ka väga palju nagu sõnasid ja ei tule, et siis tehtud. Nojah, jah. Ja, ja ikka jah, see ettekanne oli õige tehtud. Aga selles mõttes, et mina toimetasin kõik laused üle, tähendab, et kas Andres räägiks seda või ei räägiks. Kas ma usun, et see info on siis slaidide peal Arvi poolt tehtud tõene või mitte? Et see on jah. Aga need tähevead, mis seal näiteks mul sõnaviga oli, see oli nagu ini-, kuna ma toimetasin selle lause kiiresti ümber, siis. No näiteks ja, ja selles mõttes, et on jah, aga meil on see, kus see seitsmekümnendate mikrofon on siin juhtme otsas. Et kuna on siin Arvamusfestival, ma korra siin vajutan. Kuna meil on homme ka koolituspäev, siis teg-, et Bil Mari ütles, et nagu hea töö on ju, sellega on hästi. Aga et siis väike tagasiside ka tänase sessioonile, et see on homse ettevalmistuseks ja siis meil on mingi seitsme seitsmendate mikrofon siin. Et siis, kes tahab midagi küsida, et siis ma saan nagu vastata, et tulge siia. Küsige. Teised kuulevad ka. Ma küsin, mul on huvi häkke, ütelge siis neid sõnu, millega te ära tunnete, et noh, neid nüansse, millega, et oh, see on aega tehtud, tüüpilisi, vaata ma lugesin niisugust artiklit, et see pole mitte nii, see on nii ja pelgalt ja niisugused sõnad. Ma tahaks ühte mingit sellist, ma tahan igas lõigus mingit, mingit eestlaslikku maitsekat nagu slängi näha ja kui on kõik väga korrektne või kuidagi ma isegi näen, et me siin intellektuaalid või mis iganes, neil on oma mingisugused slängid. Kui ma ei leia neid, siis ma üsna tavaliselt. Ja, ja jah, ma ei leia, siis tundub, et on AI, jah, jah. Nii küsige veel, meil on siin ja andke tagasiside ka, et meil homme on samasugune üritus, et äkki lihvime või midagi. Ja samasugune asi ja see. Neli saatke oma sõbrad siia istuma. Tule siia, no see venib sinna poole tooli hunnikuni, et sa võid natuke tagasi minna sellega teine lugu. Tuttav oli, et just vastu pidades, ta sai märkuse, et miks sa mulle AI-ga kirjad kirjutad, polnud AI-d elu sees kasutanud. Et jälle see, et jah see ongi see, et kui sa oled harjunud ka kolleegilt sellist nagu armastusega tehtud, isegi kui ta võib olla väga kriitiline või mis iganes, sa tunned ära, et kas sellesse kirja on nagu doseeritud sellist armastust teise inimese vastu, aga nagu AI-lt ei tule seda, et see kuidagi ei saa aru. Küsige. Arvamusfestival on, ega siin ei ole mingi vaikusfestival. Me enne rääkisime sellest, et, et AI lihtsustab meie, ei võta meie tööd ära, vaid lihtsalt mingil määral lihtsustab või. Mingid lõigud on. Mingid lõigud võtab ära, aga mis te arvate sellest, et tänu sellele tööandja ootus töötajale on tõusnud tootlikkuse osas ja võib-olla natuke ebareaalselt tõusnud, et nii palju ta ka ära ei võta, kui oodatakse? Et vastupidi nagu töötaja stress on tegelikult suuremaks läinud. Jah, võid hoida mikrofoni, muidu mul hakkab siin kajama. Ma just tõin siia Kerlin Tiigemäega, meil oli podcast, ta rääkis natuke AI läbipõlemisest. Kus inimesed, kes ei oska AI-d kasutada hästi või tõhusalt, kardavad tööst ilma jääda. Ja teistpidi inimesed, kes kasutavad, kui nad kardavad enda nagu valesti kuidagi kasutavad, et nagu, nagu, nagu kaks, kaks nagu äärmust ja, ja noh, seal seal ongi, no mul üldiselt tundub, et täna ostetakse mingisugune odav Skilseri koolitus, kus mingi indu seal väga segases keeles üritab nagu õpetada. Ja siis palun litsents kõigile kakskümmend üheksa EURi kuus ja õppige versus see, et siis kutsuda minu kolleeg mõni või mina või mingi professionaalne koolitaja sisse, et siis organisatsioonid on korralikult sisekoolitused teha, nii nagu tehti Excelile omal ajal või mis iganes Google'ile, et, et ma näen, et paljud organisatsioonid nagu koolitamise koha pealt nagu ei investeeri ikkagi piisavalt ja see, et noh, te nüüd peate tõhusamalt tööle hakkama ja kasutage AI-d ja siis seal on, esiteks on see, kui hästi nende tööprotsess EuroopaI direktiivi suhestub nendele reeglistiku, eks ole, diskrimineerimised ja kõik asjad, mis seal nagu on ja tegelikult noh, juhtkonnad ei tea seda, nad pole ise ka ennast koolitanud. See hakkab nagu peast pihta. Sellepärast me koolitame teda siin. Nii küsimus. Tervist, mul ei ole isegi võib-olla nii palju küsimus kui sama asi, et vastu kajada ja võib-olla isiklikust perspektiivist just varasemast kogemusest töötades, et samamoodi tööandjal on olnud palju suure eelduse, et nüüd võtavad kõik meil ettevõttes kasutusele ai ja jube kiireks muutuvad kõik protsessid, hakkame tööd, loomingulist tööd samamoodi, mõõtma töötundides. Ja näiteks Jira punktides, mis on tuttav. Aga probleemiks on saanud see, et tihtipeale just väiksemates ettevõttes samamoodi, kui me räägime näiteks turundustegevustest, müügitegevustest, ei ole paljuski ära defineeritud tegelikult see tööprotsess. Mis me täna proovisime sinka-munka usina teha. Täpselt ja et, et kui me tahame kirjutada ikkagi näiteks mingit artiklit, et see toimuks kiiresti AI-ga, kui meil ei ole teada, kellele me seda täpselt kirjutame, mis on siis artikli eesmärk defineeritud, kuidas me peaksime kõlama, siis tulebki see, mida kõik nimetavad selleks AI slopiks on ju. Et väga selgelt peab olema organisatsioonis arusaam sees, mida, kellele, mis ja mille pärast tehakse. Täpselt väga hea tähelepanek, aga teeme ühe piduliku aplausi iseendale, kõik olid väga asjalikud ja hea töö.
+Title: Post-it, pastakas ja AI-agent - Eesti.ai praktiline töötuba nutikama tööpäeva disainimiseks
+SoundCloud ID: 2400184983
+Published: 2026-09-14T12:18:02Z
+Duration: 01:01:11.000
+Episode URL: https://soundcloud.com/arvamusfestival/post-it-pastakas-ja-ai-agent-eestiai-praktiline-tootuba-nutikama-toopaeva-disainimiseks-5
+Audio URL: https://feeds.soundcloud.com/stream/2400184983-arvamusfestival-post-it-pastakas-ja-ai-agent-eestiai-praktiline-tootuba-nutikama-toopaeva-disainimiseks-5.mp3
+
+Transcript
+[00:00:11.120 --> 00:00:13.560] Tere, minu nimi on Andres Kostiv.
+[00:00:13.560 --> 00:00:19.000] Olen siis hetk- , hetkel AI koolitaja siin täna.
+[00:00:19.000 --> 00:00:25.960] Ja pikemalt siis tegutsenud digiteenuste strateegina aastast, siis ma arvan, suht am
+[00:00:25.960 --> 00:00:29.840] mu, kaks tuhat kaksteist ja kaks tuhat neliteist kümme pluss aastat.
+[00:00:29.840 --> 00:00:37.520] Ja kogu see, see suurem mõte, miks neid nagu AI koolitusi teha, et, et sellest siis Eesti
+[00:00:37.520 --> 00:00:40.360] rahvas sellises AI targaks teha.
+[00:00:40.360 --> 00:00:46.760] Ja, ja noh, ma, ma võib-olla ennast tõstan sinna üheksakümnendate keskpaika, kus siis
+[00:00:46.760 --> 00:00:53.120] Henn Sarv ja Peeter Marvet ja, ja teised legendid koolitasid Eesti rahvast nagu vaata
+[00:00:53.120 --> 00:00:57.480] maailma või, või tiigrihüppe poole pealt, et siis, et, et minu nagu soov on ka selline
+[00:00:57.480 --> 00:01:01.760] , et kui viisteist aastat tagasi oli selline guugeldamise oskus oli nagu inimestel nagu
+[00:01:01.760 --> 00:01:07.280] oled, sa oskad guugeldada versus see, et sa guugeldad, siis praegult noh, ma tean väga
+[00:01:07.280 --> 00:01:12.960] palju sisekoolitusi igal pool ja ma kohtun, et enamasti inimestel ei ole seda nagu, nagu
+[00:01:12.960 --> 00:01:18.600] baar, baas AI kasutamisega oskust ja täna, täna selleks me olemegi siin, et, et õppi
+[00:01:18.600 --> 00:01:22.560] da siis nagu erinevaid, erinevaid nippe ja trikke.
+[00:01:22.560 --> 00:01:28.640] Aga kui kellelgi vähegi võimalik, telefon välja võtta, see on nagu lennuki parda che
+[00:01:28.640 --> 00:01:32.160] ck in see, mis Ryanairil seal lennujaamas.
+[00:01:32.160 --> 00:01:39.960] Et ennast võtta üks siuke minutikese, kaks ja ennast registreerida töötuppa.
+[00:01:39.960 --> 00:01:48.160] Et me, et see on pärast abiks lihtsalt, et me saame lasta AI-l andmeid analüüsida.
+[00:01:48.160 --> 00:01:57.280] Et vist jah niisugune check in, et et sellest, kes, kes saab, et sellest on abi.
+[00:01:57.280 --> 00:02:02.880] Ühe eest, okei.
+[00:02:02.880 --> 00:02:09.320] Laadis, jah, okei, check-in, check in Ryanari, check-in, pardaregistreerimine.
+[00:02:09.320 --> 00:02:11.200] Ei küsitud, ei.
+[00:02:11.200 --> 00:02:13.480] Ei ole pinguta.
+[00:02:13.480 --> 00:02:15.400] Nii.
+[00:02:15.400 --> 00:02:23.360] Et lihtsalt seal registreerida, et check-in koolitusele, kes, kes osaleb, siis võib selle
+[00:02:23.360 --> 00:02:27.920] QR koodi ära pildistada oma ägedate Zoom telefonidega.
+[00:02:27.920 --> 00:02:35.520] Aga lähme siis asja kallale, et jah, ambitsioon, väga lihtne, kõige AI targem rahvas
+[00:02:35.520 --> 00:02:40.520] ja veel nagu maailma mõttes on, on, kellele järgi jõuda, esimesena võib-olla hüppab p
+[00:02:40.520 --> 00:02:45.760] ähe Singapur, kellest tahaks nagu ette jõuda, kes on kogu seal Aasia ühenduste nagu väga
+[00:02:45.760 --> 00:02:52.480] suur Euroopa ja Aasia vaheline finantskeskus, mida, mida väga palju siis AI juhib ja
+[00:02:52.480 --> 00:02:56.520] noh, küsimus on see, et mis ka Singapur on väike riik tehnoloogiliselt väga arenenud
+[00:02:56.520 --> 00:03:01.920] , et siis, et Eesti oleks siis kõige Avitargem rahvas, et väga hea ambitsioon.
+[00:03:01.920 --> 00:03:08.000] Et siis AItarkus nagu sõltub sellest, nagu põhilistest ABC nagu AI oskustest, aga mitte
+[00:03:08.000 --> 00:03:12.160] see, et ma oskan chat'ida, vaid päriselt, kui ma midagi päriselt vaja ära teha.
+[00:03:12.160 --> 00:03:15.400] Ja ma teen selle nagu tõhusalt ja efektiivselt ära.
+[00:03:15.400 --> 00:03:21.600] Et see on nagu see esimene samm, mis, mis see võiks, mis võiks nagu toimuda.
+[00:03:21.600 --> 00:03:29.040] Ja noh, ma endast siin ei räägi, aga üldiselt olen siis teinud jah erinevaid nii riigi
+[00:03:29.040 --> 00:03:33.680] asutustele kui erasektorile kui start-up'idele, igale poole erinevaid koolitusi, aga
+[00:03:33.680 --> 00:03:37.720] mis täna on siis menüüs, et oskate koostada tõusevaid prompte?
+[00:03:37.720 --> 00:03:42.800] Siis natuke kaardistada mingeid tüütut või ajamahukat tööprotsessi, millegipärast võib
+[00:03:42.800 --> 00:03:49.840] ka see mingi talu renoveerimine olla, kui kellelgi on rahad mängus või sugu, sugulaste
+[00:03:49.840 --> 00:03:54.520] talu vaja ära renoveerida, et niisugune protsess võib ka vabalt olla.
+[00:03:54.520 --> 00:03:59.160] Tuvastuse kohad, kus tehisin aru säästab aega, vähendab käsitöö parandab kvaliteeti,
+[00:03:59.160 --> 00:04:05.480] siis ma natuke näitan siis koopilotis demonstratsiooni, kuna koopilet on de facto siis
+[00:04:05.480 --> 00:04:11.800] nii suurettevõtetes kui riigisektoris kõige nagu turvalisem viis, siis nagu kübertur
+[00:04:11.800 --> 00:04:17.280] valisuse muret nagu AI osas nagu vähendada, et siis arhitektuuri mõttes kasutab meil
+[00:04:17.280 --> 00:04:21.000] SMIT, politsei, kiirabi ja nii edasi, eks ole.
+[00:04:21.000 --> 00:04:27.080] Pangad, et selles mõttes natuke näitan, aga jällegi kellelgi on telefonis kaasas mõni
+[00:04:27.080 --> 00:04:32.960] muu klaude või chatity või gemi, nii et tegelikult see, need, need põhimõtted kehtivad
+[00:04:32.960 --> 00:04:36.000] kõikide suurkeelemudelite puhul, mis me läbi käime.
+[00:04:36.000 --> 00:04:42.760] Ja just ja täna natuke läheb aega üle, et siis saab kamandada oma AI assistendi, et mõ
+[00:04:42.760 --> 00:04:47.720] te ei ole see, et sa lähed nagu pea ees vette ja tuimalt peale ja teed oma AI assiste
+[00:04:47.720 --> 00:04:53.400] ndi ära, vaid tegelikult Assistent planeeritakse põhimõtteliselt Wordi fail ja sa pla
+[00:04:53.400 --> 00:04:58.080] neerid, mida ta tahab teha ja siis selle, see, see printsiip on seepärast oluline.
+[00:04:58.080 --> 00:05:04.480] Mis nagu aru saada, et, et kui sul süsteemid mingil põhjusel vahetuvad, näiteks Trump
+[00:05:04.480 --> 00:05:09.280] ei luba enam AI-d ja tegelikult tuleb Prantsusmaa Mistrali LM näiteks organisatsiooni
+[00:05:09.280 --> 00:05:14.000] s kasutusele võtta, siis sul need agentide jaoks loodud nagu tööprotsess on dokument
+[00:05:14.000 --> 00:05:20.120] eeritud ja nende nagu kolimine ühe AI pealt teisele on nagu lihtne versus sellega, et
+[00:05:20.120 --> 00:05:26.640] sa kõik siis vormistad ühte kohta ära ja siis Trump ütleb, et rohkem ei saa kui NATO
+[00:05:26.640 --> 00:05:28.320] kaitsekulusid ei tõsta.
+[00:05:28.320 --> 00:05:30.640] Et, et siis.
+[00:05:30.640 --> 00:05:35.560] Jah, aga võtan see, et sul siis AI ei ole ühe teenusepakkujast sõltumatu, vaid vajadus
+[00:05:35.560 --> 00:05:40.600] el sa saad nagu ümber kolida ühest kohast teise, see on ka Euroopa, siis AI direktii
+[00:05:40.600 --> 00:05:43.520] vi üks põhimõtteid, mis järgmine aasta jõustub.
+[00:05:43.520 --> 00:05:50.360] Nii, aga meil on hästi praktiline, et kõigepealt näpud soojaks selles mõttes.
+[00:05:50.360 --> 00:05:57.040] Te siin chat'ite, kes räägivad, kes, kes käsi püsti, kes on chat'inud telefonis?
+[00:05:57.040 --> 00:06:02.760] Noh, suht kiiresti teete, eks ole, sõprade sõbrannadega ja, ja, ja, ja siis oma lähe
+[00:06:02.760 --> 00:06:03.840] dastega.
+[00:06:03.840 --> 00:06:07.800] Aga mis on niisugune esimene harjutus, on see, et telefonis, no iPhone'is on, ma tea
+[00:06:07.800 --> 00:06:15.280] n, on olemas notes rakendus ja seal Androidil on ilmselt ka mingisugune ki
+[00:06:15.280 --> 00:06:20.720] ip, näiteks on väga okei rakenduskoda või siis Google Docs on nagu Androidi sees.
+[00:06:20.720 --> 00:06:29.200] Ehk siis esimene harjutus, mis me teekski nagu praktiliselt ära, on see, et.
+[00:06:29.200 --> 00:06:34.320] Võtaksite sellise, ma vaatan oma kella ka, võtaks niisugust nagu viis minutit aega.
+[00:06:34.320 --> 00:06:41.360] Ja mõtlete sellisele, siukene, sellise paari nädala jooksul, võib-olla enne puhkusi,
+[00:06:41.360 --> 00:06:44.000] mis siin nagu praegu on puhkuste aeg on ju.
+[00:06:44.000 --> 00:06:48.000] Paljud inimesed pole tööl, aga paar nädalat enne puhkust võib-olla või oli niisugune
+[00:06:48.000 --> 00:06:52.160] nagu nagu tüütu noh, mingi tüütu probleem, mis on vaja lahendada.
+[00:06:52.160 --> 00:06:57.040] Kas tööalaselt või noh, niisugune nagu ütleme see probleemi lahendamine võiks olla nagu
+[00:06:57.040 --> 00:07:01.440] mitmeid päevi nagu reaalselt, nagu noh, kui see probleem nagu laheneks, kui ta läheks
+[00:07:01.440 --> 00:07:07.000] lihtsaks, siis noh, see oleks niisugune mitmeid päevi selle probleemi lahendamisega se
+[00:07:07.000 --> 00:07:11.520] isva kategooria probleem, et viis minutit nagu mõelda ja see probleemi tulemuseks on
+[00:07:11.520 --> 00:07:18.440] põhimõtteliselt probleemiks on trallal la lap- , noh, panetegi endale üheselt kiirelt
+[00:07:18.440 --> 00:07:23.080] probleemiks oli või on või on noh, lähete tööle tagasi, lähete tagasi, jälle see probleem
+[00:07:23.080 --> 00:07:27.120] on seal, eks ole, see on inimestevaheline koostöö olla või mingi protsess olla.
+[00:07:27.120 --> 00:07:31.320] Kõik sobib, piisavalt see, et on nagu sihuke suur probleem, mida siin poole tunniga ütleme
+[00:07:31.320 --> 00:07:35.480] ära ei lahenda, vaid vajab seal päevi mõtlemist, analüüsimist, suhtlemist, mida igane
+[00:07:35.480 --> 00:07:37.760] s, võtan viis minutit aega.
+[00:07:37.760 --> 00:07:41.920] Et siis taustaks on siis teiste lavade mumin.
+[00:07:41.920 --> 00:07:46.600] Et kes hiljem tulid, istuge maha, et meil on siin mitmetapiline koolitus, et et kõik
+[00:07:46.600 --> 00:07:48.000] , mis toimub, on slaidide peal.
+[00:07:48.000 --> 00:07:50.920] Et tehke agaralt kaasa.
+[00:07:50.920 --> 00:07:57.840] Just ja tooli peal on ka siis märkmepaberite pliiatsid, et kes siis soovib endale kirja
+[00:07:57.840 --> 00:08:01.560] likult võib-olla nagu läbi mõelda seda probleemi.
+[00:08:01.560 --> 00:08:06.440] Ja üks jalg üle teise põlve peale väga mugav kirjutada.
+[00:08:06.440 --> 00:08:13.640] Et siis viis minutit võtame aega.
+[00:08:13.640 --> 00:08:20.320] No nii aeg on ümber, nagu kaitseväes öeldakse, et kuulab siia.
+[00:08:20.320 --> 00:08:23.080] Okei.
+[00:08:23.080 --> 00:08:28.160] Järgmine ülesanne on siis, kui probleem on nagu olemas, siis me tegime, põhimõtteliselt
+[00:08:28.160 --> 00:08:33.080] noh, hea oleks teha mustand eraldi dokumendis, aga nüüd on nutitelefoni nagu kätte võtta
+[00:08:33.080 --> 00:08:35.200] endale.
+[00:08:35.200 --> 00:08:42.840] Ja kui teil on mõni, siis AI rakendus endale telefoni tõmmatud, siis kasutage seda
+[00:08:42.840 --> 00:08:43.720] .
+[00:08:43.720 --> 00:08:48.480] Kui ei ole AI rakendust telefoni tõmmatud, siis üks väga lihtne nipp, mida kasutada,
+[00:08:48.480 --> 00:08:49.560] ma näitan teile.
+[00:08:49.560 --> 00:08:53.000] Mul on siin kompuuter olemas.
+[00:08:53.000 --> 00:08:59.040] Kompuutris on siis niisugune asi nagu meil on Google com.
+[00:08:59.040 --> 00:09:03.400] See on nagu harjutamise mõttes lihtsalt on Google com.
+[00:09:03.400 --> 00:09:09.560] Ja teil on siis, paremal on siis AI režiimi, ma näitan korra siis mobiili vaates võib
+[00:09:09.560 --> 00:09:18.240] -olla issam, ma teen suuremaks siin, et siin silmad näeksid midagi äkki, nii.
+[00:09:18.240 --> 00:09:25.480] Ja brauseri suurus on paigas ja siis paneme selle protsendid ka,
+[00:09:25.480 --> 00:09:28.320] seitsekümmend viis äkki või?
+[00:09:28.320 --> 00:09:29.440] Sada.
+[00:09:29.440 --> 00:09:30.720] Okei.
+[00:09:30.720 --> 00:09:35.760] Ja Mubla vaade Google'il, okei, nii, continue, nii.
+[00:09:35.760 --> 00:09:42.880] Vist, et Mublas on siis meil selle võlu, võlukepikese, võlukepikese märgi
+[00:09:42.880 --> 00:09:49.480] ke, kelle Google com ja siin, kui otsima hakata, on siis põhjatäht on luubi kohal, on
+[00:09:49.480 --> 00:09:52.360] siis Google'i otsing siis I režiimis.
+[00:09:52.360 --> 00:09:57.120] Ja põhimõtteliselt siin saab kohe nagu paugust nagu I-d kasutama hakata.
+[00:09:57.120 --> 00:10:01.960] Nagu januga kraanist vett jood siin festivalil, otsid, kus on veekraan need pudelit tä
+[00:10:01.960 --> 00:10:05.600] ita, siis Google'is kohe lähed nagu sa ei pea sisse logima, mitte midagi nagu eriti tegema
+[00:10:05.600 --> 00:10:05.760] .
+[00:10:05.760 --> 00:10:11.240] Et see on kõige kiirem viis, et siis Google com ja siis on siis AI režiimis kasutada
+[00:10:11.240 --> 00:10:17.480] ehk siis uuesti tagasi minnes mul Google com, mobiilivaade, loop on siin.
+[00:10:17.480 --> 00:10:24.280] Ja vajutate siis põmm, sest läheb siis I režiimi ja siis ongi I režiimis.
+[00:10:24.280 --> 00:10:29.120] Siin saab siis põhimõtteliselt kõike, kõike küsida, et mis, mis teil siis nagu välja
+[00:10:29.120 --> 00:10:30.440] kutse on.
+[00:10:30.440 --> 00:10:35.720] Ja teine variant on siis meil jah, mingisugune AI rakendus, noh, mina kasutan Copilo
+[00:10:35.720 --> 00:10:37.960] t.
+[00:10:37.960 --> 00:10:42.600] Et Copilot'id on siis sõnumi, sõnumi kirjutamine siinsamas, noh, ma teen seda korraks
+[00:10:42.600 --> 00:10:48.360] telefoni, et siia ma saan siis nagu sisse toksida, aga mis siis, see on siis nagu see
+[00:10:48.360 --> 00:10:52.800] tööriist, mis võiks valmis olla, et kui te nüüd on AI rakendustelefonis, kasutage seda
+[00:10:52.800 --> 00:10:58.200] , kui ei ole Google com ja siis vajutate loop, mille peal on Põhjatäht ja kes on väga
+[00:10:58.200 --> 00:11:01.880] hädas, siis tõstke käsi püsti, ma tulen.
+[00:11:01.880 --> 00:11:04.320] Lohutan teid kõrvalt.
+[00:11:04.320 --> 00:11:09.240] Leiame ja või siis või naa, teil on mingid nutitargad naabrid ka, et kes aitavad teise
+[00:11:09.240 --> 00:11:10.760] eestlase hädast välja.
+[00:11:10.760 --> 00:11:15.560] Siis nüüd on, nüüd on see hetk, kus aidata eestlane hädast välja.
+[00:11:15.560 --> 00:11:22.960] Aga siis on nüüd ka see probleemi saite kirja ja, ja siis nagu toimu
+[00:11:22.960 --> 00:11:26.400] b siis AI abil nagu probleemi lahendamine.
+[00:11:26.400 --> 00:11:31.280] Ja siis noh, ma ei näinud, kuidas inimesed hakkavad AI-d kasutama kuskil seal koduko
+[00:11:31.280 --> 00:11:38.640] ntoris, et nagu tere hommikust või kuule, mul on sihuke väike mõ
+[00:11:38.640 --> 00:11:43.800] te ja siis hakkavad nagu noh, A üritab siis nagu, nagu aru saada inimeste käest vahe
+[00:11:43.800 --> 00:11:45.040] lduva eduga.
+[00:11:45.040 --> 00:11:50.040] Aga mis on nagu siis probleemiks on see, et, et need nagu paljud, päris paljud AI töö
+[00:11:50.040 --> 00:11:56.200] riistad on siis ehitatud selle peale kahjuks nagu kommertsi mõttes, et te saaksite neid
+[00:11:56.200 --> 00:12:04.600] dopamiini lakse nagu heast kommikesest ja nad siis ei saa ei nagu põhimõtteliselt la
+[00:12:04.600 --> 00:12:09.040] hendada, hakkame kohe tööle ja noh, mida iganes sa seda sisse annad, oma selliseid nagu
+[00:12:09.040 --> 00:12:15.800] vajadusi, hüpoteese, siis kahjuks on nagu AI mudelid on siis sind rõõmustavaks ehita
+[00:12:15.800 --> 00:12:20.240] tud ühe, ühe lihtsa eesmärgiga, et sa noh, kui sa kuutasu selles paketis oled, siis ju
+[00:12:20.240 --> 00:12:21.840] mala eest ei loobuks.
+[00:12:21.840 --> 00:12:23.920] See tähendab sihuke nagu hea, hea tuju tekitaja.
+[00:12:23.920 --> 00:12:30.080] Aga teistpidi noh, seda nimetatakse niisugune nagu üldine nagu konsumeralism, aga teist
+[00:12:30.080 --> 00:12:34.080] pidi see, et okei, et sa tead, kuidas keelemudel töötab, et see nagu päriselt siis panna
+[00:12:34.080 --> 00:12:40.080] oma reaalset probleemi lahendama, siis on siukene kolme, kolmelõiguline loits nagu Ha
+[00:12:40.080 --> 00:12:41.520] rry Potteri filmis.
+[00:12:41.520 --> 00:12:44.200] Et selle te võiksite endale.
+[00:12:44.200 --> 00:12:47.080] Mõte on siis sellest, et teil see probleem oli teada.
+[00:12:47.080 --> 00:12:51.480] Ja kujutage ette, et te saaks probleemi lahendamiseks palgale võtta kellegi endale töö
+[00:12:51.480 --> 00:12:58.960] le nagu uus kolleeg, mingi ametinimetusega, tehnik, assistent, toruparandaja,
+[00:12:58.960 --> 00:13:02.960] projektijuht, mida iganes, eks ole, sa annad talle rolli, okei.
+[00:13:02.960 --> 00:13:08.720] Ehk siis mitte sa oled mingis ametirollis näiteks noh, oled mingi talu renoveerimise
+[00:13:08.720 --> 00:13:13.800] projektijuht või oled mingi, mingisugune juriidiline nõustaja.
+[00:13:13.800 --> 00:13:19.400] Et sa annad sellele AI-le kohe alguses selle rolli nagu üli-ülioluline.
+[00:13:19.400 --> 00:13:24.480] Mitte see, et mina olen, vaid oled t-tähega.
+[00:13:24.480 --> 00:13:29.640] Ja kuna see probleemi saite ennem kirja, siis siin on nagu see loitsu mustand, et ma
+[00:13:29.640 --> 00:13:33.160] tahan aitab mind mingi aktuaalse probleemiga, et te saite kirja, et probleemiks on b
+[00:13:33.160 --> 00:13:34.920] la-blabla.
+[00:13:34.920 --> 00:13:38.000] Ja te võite taustainfoks siis mõned laused juurde anda.
+[00:13:38.000 --> 00:13:43.160] Lisaks selle probleemile noh siuke kaks-kolm lauset, et noh, taustainfoks, et millest
+[00:13:43.160 --> 00:13:45.840] jutt käib, on ju.
+[00:13:45.840 --> 00:13:51.400] Ja, ja mis on siis oluline, on see, et siis te ootate AI-lt lahendust.
+[00:13:51.400 --> 00:13:56.560] Aga mis on nagu inim- , see on täiesti okei, et inimesed ei oska seda probleemi nagu
+[00:13:56.560 --> 00:14:03.080] , nagu ära sõnastada ja, ja siis kuidagi mõnikord juhtub see, et see nagu jääd AI-ga
+[00:14:03.080 --> 00:14:08.000] nagu pool tundi, tund nagu aeg, aeg kaob ja saad nagu AI-ga juba, et tulud, kulutanud
+[00:14:08.000 --> 00:14:09.720] mingi terve tunni nagu lobisemisel ära.
+[00:14:09.720 --> 00:14:13.640] Selle asemel, et võib-olla AI kasutada nagu koonduvalt, et siis nagu veerand tunniga
+[00:14:13.640 --> 00:14:15.520] on tulemus käes.
+[00:14:15.520 --> 00:14:22.080] On ju, käsi püsti, kellel on mõnikord AI-ga liiga kaua läinud nagu arutamiseks on ju
+[00:14:22.080 --> 00:14:22.120] .
+[00:14:22.120 --> 00:14:28.040] Ja siis ongi see, et siis ei, ei kasutada, siis nagu öeldakse, nimetatakse koonduvalt
+[00:14:28.040 --> 00:14:33.800] prompt'imist, kes tahab, võtke istet ja mul on siin mitmeetapiline koolitus, et te mingi
+[00:14:33.800 --> 00:14:36.280] s etapis saate nagu edasi kaasa teha.
+[00:14:36.280 --> 00:14:41.760] Et istuge julgelt maha, võtke pastakas paber ja, ja, ja, ja naabrid saavad ka öelda,
+[00:14:41.760 --> 00:14:46.200] istuge meie naabri lähedale, ta ütleb, et küsige, et mis toimub ja siis, kas saate kohe
+[00:14:46.200 --> 00:14:46.800] pardale.
+[00:14:46.800 --> 00:14:52.200] Aga nüüd on needsamad kolm tekstilõiku, et ta on mingis rollis, kelle te siis nagu pa
+[00:14:52.200 --> 00:14:55.720] lkasite appi endale mingi päris tööroll.
+[00:14:55.720 --> 00:14:59.880] Ja siis ütleb, ma tahan, et see aitab mind mingi probleemiga taustainfoks ja siis enne
+[00:14:59.880 --> 00:15:04.720] alustamist intervjueeri mind ja esita mulle viis olulist avatud küsimust ja ma ise ütle
+[00:15:04.720 --> 00:15:12.640] n niimoodi, paneks siia lõppu isegi ühekaupa nii ehk siis
+[00:15:12.640 --> 00:15:19.080] , mis siis toimub, on see väga pikalt ei süvene, ei lähe teemasse, aga kuidas AI age
+[00:15:19.080 --> 00:15:19.760] ndid toimuvad?
+[00:15:19.760 --> 00:15:22.680] Me tegelikult hakkame sinna nagu agentide poole minema.
+[00:15:22.680 --> 00:15:28.360] Nemad töötavad siis nagu see instruktsioonide või juhiste peale ja täna näiteks kõige
+[00:15:28.360 --> 00:15:35.000] võimsam siin AI mudel väidetavalt siis, et Claude näiteks, laude viis, siis tema ka tööta
+[00:15:35.000 --> 00:15:40.440] b siis nagu skill'ide instruction'ina ja me ja seal on siis ühe skill'i kirjeldus, mis
+[00:15:40.440 --> 00:15:45.280] nagu AI juhisteks nagu tehakse või siuke nagu AI oskus on kuskil tuhat kakskümmend neli
+[00:15:45.280 --> 00:15:48.880] märki, mis laias plaanis nagu pool A4-ja.
+[00:15:48.880 --> 00:15:53.240] Nii, ja kui ma ütleks, et täna seda probleemi ära sõnastasite, see on võib-olla üks la
+[00:15:53.240 --> 00:15:55.640] use, on ju, kõik said aru?
+[00:15:55.640 --> 00:15:59.000] Teie probleem on võib-olla üks lause, võib-olla see, et te nagu laiendasite oma probleem
+[00:15:59.000 --> 00:16:01.600] i, see on siis võib-olla nüüd kolm lauset, neli lauset.
+[00:16:01.600 --> 00:16:06.200] Nüüd oleks vaja kuidagi A- jaoks enam-vähem mingi pool A4 sisu, et seda probleemi no
+[00:16:06.200 --> 00:16:07.400] rmaalselt lahendada.
+[00:16:07.400 --> 00:16:12.440] Ja kõige tõhusam viis on see, et ta ise küsib juurde nagu puuduva info toetudes selle
+[00:16:12.440 --> 00:16:18.800] le, mis te juba siis nagu sinna probleem on, taustainfoks on ja siis ta küsib juurde
+[00:16:18.800 --> 00:16:25.000] ja siis saab AI, nagu enam-vähem selle, selle poole, pool A4-ja teksti kokku, millega
+[00:16:25.000 --> 00:16:27.080] siis nagu probleemi lahendama minna.
+[00:16:27.080 --> 00:16:33.760] Mis, kuidas ta ei tee, siis juhtub see, et ta ise valib nagu juurte küsimise rajad.
+[00:16:33.760 --> 00:16:37.280] Ja ta võib nagu väga oluliselt teemast eemale kalduda.
+[00:16:37.280 --> 00:16:42.640] Aga meie tahame teda nagu koonduvalt suruda aina rohkem siis nagu probleemi lahendamise
+[00:16:42.640 --> 00:16:43.600] poole.
+[00:16:43.600 --> 00:16:47.760] Ehk siis võtame nüüd järgmised selline viis minutit, te saite ennem oma probleemikirja
+[00:16:47.760 --> 00:16:53.000] , no mingi väljakutse, mis teil siis enne puhkusele minekut või nüüd puhkused naastes
+[00:16:53.000 --> 00:16:57.360] sihuke tõenäoliselt kaks-kolm tööpäeva on vaja noh, mingi niisugune suurem probleem,
+[00:16:57.360 --> 00:17:02.240] mis on nagu painanud, kas see on siis, ma ei tea, eramõttes või töö mõttes.
+[00:17:02.240 --> 00:17:07.720] Et siis selle peale mõelge ja proovige seal parempoolse, oled mingis rollis, kes taha
+[00:17:07.720 --> 00:17:12.960] b, võib pildistada, et ta saab nagu teksti lähemalt lugeda, kes kaugele ei näe.
+[00:17:12.960 --> 00:17:18.760] Ja proovige täita ja nüüd see viimane lõik, jätke nagu sõna-sõnalt samaks, on ju, et
+[00:17:18.760 --> 00:17:21.160] see lõik, lõik jääb nagu sõna-sõnalt samaks.
+[00:17:21.160 --> 00:17:26.800] Et võtame selline viis minutit ja teil on probleem, oli ennem olemas, mis niisugune töö
+[00:17:26.800 --> 00:17:30.040] alane väljakutse probleemiks on bla-bla-bla, on ju.
+[00:17:30.040 --> 00:17:35.360] Siis võtate selle, selle konteksti ja, ja vormistate ära, et võtan viis minutit aega
+[00:17:35.360 --> 00:17:37.600] rahulikult ja telefonid välja ja.
+[00:17:37.600 --> 00:17:43.680] Ja veel kord, kes, kellel on AI äpid olemas, siis seal telefonis kasutage neid ja kui
+[00:17:43.680 --> 00:17:47.760] ei ole, siis veelkord, et lähete Google'isse.
+[00:17:47.760 --> 00:17:53.640] Meil on siis Google'is on veel kord Google Com on ju, kes nüüd ühinesid ja siin on lu
+[00:17:53.640 --> 00:17:58.080] ubikene, millel on Põhjatäht, nagu otsingusse läheb sisse, siis on kohe nagu AI reži
+[00:17:58.080 --> 00:17:59.360] imis hakkab otsima.
+[00:17:59.360 --> 00:18:04.600] Sa ei pea nagu kuskile sisse logima keminiid kasutama, et kohe läheb käima.
+[00:18:04.600 --> 00:18:10.640] Ja noh, ütleme mingi tervisemuresid ärge sinna sisse doseerige või siis ämma pärandus
+[00:18:10.640 --> 00:18:18.880] e suurus number, aga selline mingi üldisem probleem, et ma ei tea, seal.
+[00:18:18.880 --> 00:18:23.080] Võib-olla on mingi koostööprobleem kuskil osakonnas, suur organisatsioonis, et noh, kuna
+[00:18:23.080 --> 00:18:25.960] gi ei tea, mis see võib nagu olla.
+[00:18:25.960 --> 00:18:35.120] Et siis viis minutit aega teen suureks uuesti.
+[00:18:35.120 --> 00:18:42.040] Nonii viimane minut saigi täis ja siis võtan, võtan nagu selle harjutuse kokku, et mis
+[00:18:42.040 --> 00:18:46.240] , mis tegelikult edasi hakkab toimuma, on see, et meil siin koolitusel ei ole aega, aga
+[00:18:46.240 --> 00:18:52.000] siis te nagu nüüd umbes niisugune kümme minti veerand tundi siis vastate nagu ei küsimus
+[00:18:52.000 --> 00:18:52.800] tele.
+[00:18:52.800 --> 00:18:57.640] Ja mida siis saab teha, on see, et see AI peaks siis korjama kuskil siukse poole A4-
+[00:18:57.640 --> 00:19:01.880] ja nagu jagu siis nagu taustainfot ja teksti kokku.
+[00:19:01.880 --> 00:19:06.880] Mis probleemi nagu teraviku moodustab väga selgelt talle, ta saab siis kohe nagu ühe
+[00:19:06.880 --> 00:19:08.480] plaksuga nagu lahenduse ära anda.
+[00:19:08.480 --> 00:19:12.440] Ja minu koolitustel on teinud, et siis see lahendus, mis siit välja tuleb.
+[00:19:12.440 --> 00:19:18.320] Noh, ütleme niimoodi, et sihuke kaheksakümmend, üheksakümmend protsenti on nagu, ongi
+[00:19:18.320 --> 00:19:20.560] olemas ühe pauguga tehtud.
+[00:19:20.560 --> 00:19:25.640] Ja siis põhimõtteliselt see tähendab, on see, et võtate oma mingi Wordi faili lahti ja
+[00:19:25.640 --> 00:19:30.120] veerand tundi kavandate oma seda prompt'i.
+[00:19:30.120 --> 00:19:35.600] Veerand tundi vastate Pronti küsimustele ja teil on poole tunniga mitme päeva mingisu
+[00:19:35.600 --> 00:19:42.160] gune suurem mingi teema nagu, nagu noh, laua, laualt maas nagu ära lahendatud I poolt
+[00:19:42.160 --> 00:19:42.440] .
+[00:19:42.440 --> 00:19:47.320] Et, et see on nagu see tõhus viis, selle alternatiiviks ongi see, et siis inimesed noh
+[00:19:47.320 --> 00:19:50.600] , kõige, kõige kurvemad sündmused on see, et kui inimene kulutab viiskümmend minutit
+[00:19:50.600 --> 00:19:55.200] mingi juba AI-ga chat'imisele ja AI läheb nii põõsasse minema ja teda on nagu suht ke
+[00:19:55.200 --> 00:19:58.520] eruline tagasi rajale saada, sa hakkad nagu uuesti nullist pihta.
+[00:19:58.520 --> 00:20:03.200] Kes, kes on kogenud siukest jama on ju jah, et selles mõttes ongi see, et siis on nagu
+[00:20:03.200 --> 00:20:07.760] teadlikud ja siis see teadlik koondub prompt'imine on siis veel kord siis IO assistent
+[00:20:07.760 --> 00:20:12.200] ide ja agendsete töövoogude ehitamiseks see agent käis siin nagu, nagu erineval viis
+[00:20:12.200 --> 00:20:13.160] il läbi.
+[00:20:13.160 --> 00:20:17.640] Et noh, minu käsitluses on ikkagi, agent on kratt, kes teeb mingi töö ära, mida sa ise
+[00:20:17.640 --> 00:20:18.880] ei viitsi teha.
+[00:20:18.880 --> 00:20:20.800] Kasvõi iga esmaspäev kell üksteist.
+[00:20:20.800 --> 00:20:25.760] Et siis ma nagu ütlengi, et noh, et ja siis nagu A ja assistentides moodustatakse siis
+[00:20:25.760 --> 00:20:31.880] nagu agentseid töövoogusid, sest me räägime selle nendest agentidest, millest siis eel
+[00:20:31.880 --> 00:20:34.240] mised esinejad siin laval siis rääkisid ka.
+[00:20:34.240 --> 00:20:39.960] Ja nüüd, kui hakata jah, tõesti juhiseid andma AI-le, siis kindlasti on oluline see ro
+[00:20:39.960 --> 00:20:44.280] ll, probleem, mida ta lahendab, probleemid elanikuna nagu taustainfot anda ja siis ta
+[00:20:44.280 --> 00:20:46.760] korjaks nagu kriitilise taustainfo juurde.
+[00:20:46.760 --> 00:20:52.800] Et see on nüüd see, see, kas me teeme nüüd väga lihtsa asja, et mul on mingi vanatädi
+[00:20:52.800 --> 00:20:58.760] pärandatud talu renoveerimisprojekt või, või teil on mingisugune konteiner laevade, ta
+[00:20:58.760 --> 00:21:05.280] rneahela nagu ülevaatamine, et siis see kategooria mõttes nagu ei ole vahet, nagu, nagu
+[00:21:05.280 --> 00:21:10.480] noh, nagu, nagu mingisuguse assistendi või agentse töövoo ehitamise sisendiks, vaid küsimus
+[00:21:10.480 --> 00:21:15.440] , et teil on dokumenteeritud, et mis probleemi ta peab lahendama, mis taustainfod on
+[00:21:15.440 --> 00:21:17.440] olemas, dokumentatsioon jääb alles.
+[00:21:17.440 --> 00:21:22.120] Ja nagu ma ütlesingi, et nagu Euroopa AI direktiiv, mis tuleb ka välja, et see on üks
+[00:21:22.120 --> 00:21:27.840] printsiip, on see, et sul on AI suurkeelemudel on platvormist sõltumatu, et kui see on
+[00:21:27.840 --> 00:21:34.280] teil kuskile Google Docs'i või mis iganes noh, sellise agentse tegevuse nagu, nagu te
+[00:21:34.280 --> 00:21:40.480] kstina kirjutatud ja te üks hetk täna kasutate Cloudit, järgmine kasutate Copilot'it
+[00:21:40.480 --> 00:21:44.080] , siis ühest süsteemist teise kolimine ei ole nii suur peavalu, kui teil on ära doku
+[00:21:44.080 --> 00:21:45.240] menteeritud.
+[00:21:45.240 --> 00:21:50.840] Mida, mida assistendid teevad ja milliseid agentsed töövoogusid on plaanis esitada, aga
+[00:21:50.840 --> 00:21:55.560] sinna me jõuame varsti, et, et selles mõttes on, saite, see on, see on hästi oluline
+[00:21:55.560 --> 00:22:01.440] nagu retsept, et mõista, et seda rolli, probleemi taustainfot ja info juurde, tausta
+[00:22:01.440 --> 00:22:04.200] info juurde siis küsimist.
+[00:22:04.200 --> 00:22:08.800] Ja isegi on niimoodi, et võib viis küsimust ära küsida ja teil tundub puusatundega, ta
+[00:22:08.800 --> 00:22:11.560] küsis mingit valesid asju.
+[00:22:11.560 --> 00:22:15.040] Siis, siis ütleb, küsi mul veel viis küsimust.
+[00:22:15.040 --> 00:22:18.960] Siis, siis ta küsib mingi valikvastuse, et anna mulle numbreid, et palju seda oli, palju
+[00:22:18.960 --> 00:22:23.840] todased nagu triviaalsed jah-ei vastuseid, mis küsi mulle avatud küsimusi viis tükki
+[00:22:23.840 --> 00:22:25.080] veel juurde.
+[00:22:25.080 --> 00:22:29.960] Et, et niimoodi saab nagu AI-d nagu nõuda ja nõuda, et ta siis nagu ja siis, kui lõpu
+[00:22:29.960 --> 00:22:33.480] ks see info on koos, et siis ta, siis ta nagu piisab, piisavalt nagu taustainfot, et
+[00:22:33.480 --> 00:22:39.360] ma võin siitsamast tegelikult öelda kohe, et tee see, tee mulle näiteks Cloud'e skill
+[00:22:39.360 --> 00:22:44.320] , nagu --- töötan, on ju, tee mul Cloud skill sellest, sellest asjast põhimõtteliselt
+[00:22:44.320 --> 00:22:47.520] , et, et see, et see on väga, väga lihtne.
+[00:22:47.520 --> 00:22:54.760] Nii natuke kiiresti kappan üle sellised tüüpilised kontoritöö teemad, et
+[00:22:54.760 --> 00:22:59.240] selle koolituse raames ka, et niisugune nutikam kontoritöö ja siis jõuame siin nende
+[00:22:59.240 --> 00:23:04.560] le AI assistentide agentsete töövoogudeni ehk siis see oli siis nagu põhimõtteliselt
+[00:23:04.560 --> 00:23:10.200] hetkel noh nagu AI assistent, mida korduvalt kasutatakse iga nädal, toitub täpselt sama
+[00:23:10.200 --> 00:23:12.760] sugusest struktuurist, nagu me eelmises harjutuses harjutasime.
+[00:23:12.760 --> 00:23:17.200] Aga põhimõtteliselt sul on siis kontoritöötajal, võib-olla tõesti siuksed teemad nagu
+[00:23:17.200 --> 00:23:21.920] koosolekute planeerimine, dokumentide vormindamine, arhiveerimine, e-kirjade saatmine
+[00:23:21.920 --> 00:23:27.200] , sorteerimine, mingi lobi tegevus, veenmine, noh siuksed kõik nagu.
+[00:23:27.200 --> 00:23:32.480] Et siis näide on siin, et lühike kokkuvõte homsest meeskonnakoosolekust, lisajärelte
+[00:23:32.480 --> 00:23:35.400] gevused, rmista see professionaalseks e-kirjaks.
+[00:23:35.400 --> 00:23:42.520] Et siin ma slaidi lõpus on veel linke nagu mitme, sajakonnale nagu kontoriteemale,
+[00:23:42.520 --> 00:23:47.280] aga kiiresti käin läbi, et näiteks ärianalüütik, andmeanalüütik.
+[00:23:47.280 --> 00:23:51.000] Andmeanalüüsi tulemuste raporteerimine ehk siis üks asi on see, et ta teeb näiteks tead
+[00:23:51.000 --> 00:23:56.440] uslikku tööd, aga teine on see, et näiteks teeb võib-olla, ma ei tea, vähem, vähem tead
+[00:23:56.440 --> 00:24:01.480] uses olevatele sponsoritele selle tulemuse söödavaks, siis see perspektiiv täiesti nagu
+[00:24:01.480 --> 00:24:06.200] muutub, et sa pead nagu näiteks I- kasutad, tee see, et kümne aastane laps saaks, eks
+[00:24:06.200 --> 00:24:08.440] ole, ilusasti aru.
+[00:24:08.440 --> 00:24:12.720] Ja trendide visualiseerimine näiteks, et analüüsi kvartali müügiandmete aruandeid koos
+[00:24:12.720 --> 00:24:18.760] töökokkuvõitlike aruanne ja tuues esile siis trendid ja soovitused, siis näide on näiteks
+[00:24:18.760 --> 00:24:20.800] juhi abi puhul.
+[00:24:20.800 --> 00:24:26.240] Näiteks siis juht, juhtkonna ajakava haldamine koosolekute protokollid, kliendisuhete
+[00:24:26.240 --> 00:24:28.680] koordineerimine, kliendisuhtluse koordineerimine.
+[00:24:28.680 --> 00:24:34.280] Et väga palju on siis nagu kommertsettevõte, kes toob purgisuppi kuskilt või beebito
+[00:24:34.280 --> 00:24:40.960] itu kuskilt Itaaliast või sul on riigiasutus, kes siis omab partnerlussuhted teiste riigi
+[00:24:40.960 --> 00:24:48.040] asutustega, et noh kes on kellele klient, kes on tarnija, kes infot vajab, et tegelikult
+[00:24:48.040 --> 00:24:50.840] see, see käib juhi abidel igatpidi läbi.
+[00:24:50.840 --> 00:24:55.520] Aga jällegi, et näiteks päevakava loomine on nagu lihtne asi.
+[00:24:55.520 --> 00:24:59.080] Tegevjuhi näide või siis tippjuhi näide.
+[00:24:59.080 --> 00:25:03.760] Strateegiliste otsuste langetamiseks taustainfo analüüs, turuinfo ja konkurentsi anal
+[00:25:03.760 --> 00:25:09.720] üüsi tegemine, sisemiste memo- ja teadaannete koostamine, näiteks näide on kirjuta lü
+[00:25:09.720 --> 00:25:15.520] hike memotöötajatele selgitades firma USA tegise suuna peamisi eesmärke või millegip
+[00:25:15.520 --> 00:25:21.760] ärast ka riigiasutuse oma, vahet ei ole ja kuidas igaüks saab kaasa aidata näiteks on
+[00:25:21.760 --> 00:25:25.960] just augustis väga palju riigiasutused teevad neid ka suvekoole ja, või noh, jutumärk
+[00:25:25.960 --> 00:25:30.480] ides siukesi suvepäevade moodi asju.
+[00:25:30.480 --> 00:25:34.400] Et, et siis seal on nagu üsna tavaliselt käib see läbi.
+[00:25:34.400 --> 00:25:36.440] Või siis projektijuhtimine.
+[00:25:36.440 --> 00:25:41.440] Noh, projektijuhtimine on lihtne, välja arvatud, et projektijuhtimine on nii lihtne nagu
+[00:25:41.440 --> 00:25:46.600] rattasõit välja arvatud ratas põleb, maailm põleb, kõik põleb.
+[00:25:46.600 --> 00:25:51.880] Aga ikkagi projekti planeerimine ajakava jälgimine, riski eelarve analüüsi nagu aega
+[00:25:51.880 --> 00:25:56.560] teha, osapoolte suhtlus, dokumentatsiooni.
+[00:25:56.560 --> 00:26:01.200] Promti näidet projekti kick-of dokument, mis sisaldab eesmärke ajajoont vahetapp ja põhi
+[00:26:01.200 --> 00:26:01.680] osalejaid.
+[00:26:01.680 --> 00:26:03.640] Roll ja riskide analüüsi.
+[00:26:03.640 --> 00:26:09.200] Et käsi püsti, kes on osalenud projektikoosolekutel, mis on väga segase infoga käima
+[00:26:09.200 --> 00:26:10.760] lükatud.
+[00:26:10.760 --> 00:26:16.320] Valdav nii, siis, siis on mu jutt adekvaatne, ma arvan.
+[00:26:16.320 --> 00:26:22.600] Finantsassistent, raamatupidamisasistent, arvete sisestamine, arved, kulud, maksete jä
+[00:26:22.600 --> 00:26:28.800] lgimine, kulukontroll praegu tõi ka siin LHV pangal on, eks ole, AI liidestust näiteks
+[00:26:28.800 --> 00:26:32.680] olemas, et saad nagu väikeettevõtjatel rohkem automatiseerida.
+[00:26:32.680 --> 00:26:39.600] Kuluaruannete kontrolli ja eelarve ülevaateid ja prognoose, et, et mis ma tahtsin nagu
+[00:26:39.600 --> 00:26:46.520] välja tuua, et, et mida mõeldakse, et see AI teeb sellise kognitiivse nagu raske töö
+[00:26:46.520 --> 00:26:53.720] nagu inimesel ära ja inimene jääks rohkem selliseks näiteks nagu unis
+[00:26:53.720 --> 00:27:00.840] tajaks, kontseptualiseerijaks ja siis AI tehtud, siis tulemuste nagu kontrolli
+[00:27:00.840 --> 00:27:04.160] jaks, kontrollpunktidest, seesama AI direktiiv, mis jõustub.
+[00:27:04.160 --> 00:27:09.040] Tegelikult tahab, et inimestel oleks väga palju noh, AI kiirendab mingit töövoogu, näiteks
+[00:27:09.040 --> 00:27:13.480] tee mingi analüüs ära või ma ei tea kavanda asutuse suvepäevad.
+[00:27:13.480 --> 00:27:17.600] Aga et inimene siis nagu otsustuskohtades on alati juures, siis nagu analüüsib, kontroll
+[00:27:17.600 --> 00:27:20.480] ib ja otsustab siis kriitilise mõtlemisega nagu inimene juures.
+[00:27:20.480 --> 00:27:26.800] Ehk see jutt, et AI võtab meie töö ära, et ma nagu seda juttu vähemalt, vähemalt Euroopa
+[00:27:26.800 --> 00:27:31.720] direktiivi järgi ei tohiks HI tööd ära võtta, sest seal on siis noh, me räägime siuks
+[00:27:31.720 --> 00:27:36.760] ed väiksematest, ütleme siis assistendi töövoogudest, mida inimene peab üle kontroll
+[00:27:36.760 --> 00:27:41.240] ima ja me räägime agentsetest töövoogudest, mida inimene peab üle kontrollima, ehita
+[00:27:41.240 --> 00:27:45.640] ma, kontrollmehhanismid, mis ei ole haiga tehtud tihti, vaid on tehtud algoritmilise
+[00:27:45.640 --> 00:27:46.680] kontrollimisega.
+[00:27:46.680 --> 00:27:53.840] Et selles mõttes ei, ei võta see AI nagu selles mõttes täielikku inimese tööd ära, vaid
+[00:27:53.840 --> 00:27:58.080] võtab siis võib-olla mingit, võtab võib-olla nende töö ära, kes võib-olla vaid ei oska
+[00:27:58.080 --> 00:27:59.440] kasutada.
+[00:27:59.440 --> 00:28:04.800] Aga natuke need asjad, mis ma rääkisin.
+[00:28:04.800 --> 00:28:08.400] Te istute siin siin kahekesti kolmekesti.
+[00:28:08.400 --> 00:28:13.360] Et need, kes istuvad kolmekesti, et lihtsalt paremal ja vasakul olevatest inimestest
+[00:28:13.360 --> 00:28:19.840] teha niisugune väike vestlusgrupikene, et korraks arutada sihuke neli minutit.
+[00:28:19.840 --> 00:28:25.800] Kus te näete potentsiaali nagu AIs kasutamiseks nagu igapäevatöös, mida pole veel ole
+[00:28:25.800 --> 00:28:29.920] te kuulnud, näinud, keegi on teinud näiteks, milliseid tegevusi korra nädalas, korra
+[00:28:29.920 --> 00:28:34.840] päevas minna osa ajast kulub rutiinsele tekstitööle näiteks ja kas me saaks midagi ava
+[00:28:34.840 --> 00:28:41.120] ilab delegeerida, et siis sellised naabrid või kolmikud, et lihtsalt sihuke kolm-neli
+[00:28:41.120 --> 00:28:48.480] minutit võtame aega, et, et teadlikku ka, et üks inimene räägib üks minut jutujärje teise
+[00:28:48.480 --> 00:28:53.840] le ja kuulate, et siis korraks sihuke, võtame kolm minti lobisemist.
+[00:28:53.840 --> 00:29:00.560] Et mis, mis töölõikusid, et mis tegevusi korra nädalas päevas, rutiinsed tekstitööd?
+[00:29:00.560 --> 00:29:03.040] Kas midagi saaks aidata ka?
+[00:29:03.040 --> 00:29:08.040] Jah, mingid naabrid, kolmikud, paarikesed, moodustage seal, kes kolmekeste reas istu
+[00:29:08.040 --> 00:29:14.680] b, saab paremalt vasakult võtta.
+[00:29:14.680 --> 00:29:20.720] Käsi püsti, kes on nõus võib-olla seda grupi mingeid tulemusi paari lausega jagama, lihtsalt
+[00:29:20.720 --> 00:29:24.840] selline, ma ei tea, mingi mõttekohta või imestamiskohta või murekohta või mida igane
+[00:29:24.840 --> 00:29:25.880] s, kõik sobib.
+[00:29:25.880 --> 00:29:33.080] Me oleme Arvamusfestival, me ei ole siin mingi, mingi vaikuse festival.
+[00:29:33.080 --> 00:29:35.560] Nonii, see on siis mikrofoni sisse.
+[00:29:35.560 --> 00:29:37.440] Võtke.
+[00:29:37.440 --> 00:29:42.360] Et siis siuke kaks lauset, et mis teil tundus, mida te kuulsite või mingi murekoht või
+[00:29:42.360 --> 00:29:46.920] noh, siis püsti pikali, kuidas keegi soovib.
+[00:29:46.920 --> 00:29:48.000] Kas mind on kuulda, jah?
+[00:29:48.000 --> 00:29:50.720] Nüüd tahab arvamusfestivali arvamus.
+[00:29:50.720 --> 00:29:58.760] Need Daisist ja meil tuli põhiteemad, üks on selli- või
+[00:29:58.760 --> 00:30:05.920] sai aidata email'e joru, mis sisse tuleb, paremini sünteerida, sünte
+[00:30:05.920 --> 00:30:06.840] esida.
+[00:30:06.840 --> 00:30:14.760] Et ei pea neid ükshaaval ise läbi.
+[00:30:14.760 --> 00:30:18.080] Nüüd tuleb seitsmendate mikrofon.
+[00:30:18.080 --> 00:30:20.000] Väga hea.
+[00:30:20.000 --> 00:30:22.280] Juhe käes ja saab tantsu.
+[00:30:22.280 --> 00:30:24.880] Kõla, kõlarist eemale.
+[00:30:24.880 --> 00:30:31.560] Nii, ühesõnaga, et AI võiks aidata siis puhkuselt tulnul näiteks kogu selle email'i,
+[00:30:31.560 --> 00:30:34.920] email'id paremini läbi, kiiremini läbi lugeda ja sünteesida.
+[00:30:34.920 --> 00:30:41.360] Ja teine, millega tõenäoliselt enamus siin on kokku puutunud koosolekute protokollimine
+[00:30:41.360 --> 00:30:45.400] ja, ja nendest siis nagu olulise tähtsama väljatoomine.
+[00:30:45.400 --> 00:30:50.080] See on küll päris keeruline, sellepärast et noh, kuidas siis ikkagi AI saab aru, mis
+[00:30:50.080 --> 00:30:51.560] asi see tähtis on.
+[00:30:51.560 --> 00:30:56.680] Aga kui seda saaks teha inimese asemel AI, siis sellest oleks ka tohutult juba ajavõ
+[00:30:56.680 --> 00:30:59.040] itu.
+[00:30:59.040 --> 00:31:03.520] Nonii meil on juhe- juhtme pikkust jätkub veel, ma vaatan, kui pikalt see läheb, kuni
+[00:31:03.520 --> 00:31:05.040] see ära rebib.
+[00:31:05.040 --> 00:31:12.320] Nii keegi veel, võib-olla siukest tulemust, mis grupi, mingi tulega, jah niisugune
+[00:31:12.320 --> 00:31:17.800] nagu imestamise kohta, murekohta, võimaluste kohta kõik loeb, meil on Arvamusfestival
+[00:31:17.800 --> 00:31:19.080] ikkagi.
+[00:31:19.080 --> 00:31:24.640] Tervist, ma esitasin EIA ülimalt ambitsiooniga probleemi.
+[00:31:24.640 --> 00:31:31.880] Kuidas lahendada Eesti Vabariigi ATH ala diagnoosimist ja see tõ
+[00:31:31.880 --> 00:31:39.240] i mulle välja võrdlus statistika põhjamaadega, kus vahe on isegi kümne või viie
+[00:31:39.240 --> 00:31:47.840] teistkordne ja mainis, et peaks riskigrupp sõel testima perearstide juures
+[00:31:47.840 --> 00:31:53.120] , kuna mõju kogu rahva tervisele on nii suur, see on lühikokkuvõte.
+[00:31:53.120 --> 00:31:56.840] Ja suurepärane, väga hea probleem, väga võimas probleem, jah.
+[00:31:56.840 --> 00:32:02.280] Keegi veel tahab jagada nagu imestamismure kohta, väga heietame, ärge jääga, aga nii
+[00:32:02.280 --> 00:32:05.120] sugune paari lausega.
+[00:32:05.120 --> 00:32:11.120] Ma vaatan, kui pikaks see läheb, ootame siit üle laste vahelt läbi ja.
+[00:32:11.120 --> 00:32:16.880] Ma ütleks lühidalt selline mure jäi üles, et tegelikult see sisestada see, et ta näiteks
+[00:32:16.880 --> 00:32:24.120] mul aitaks oma tööd paremini, kiiremini teha, minu aega kokku hoida, et see, et ma
+[00:32:24.120 --> 00:32:29.200] peaksin ise kõigepealt siis vot sellesama sisendi andma või selle, kuidas selle nimi
+[00:32:29.200 --> 00:32:31.080] oli, kohe vaatan, tähtis.
+[00:32:31.080 --> 00:32:32.520] Juhise.
+[00:32:32.520 --> 00:32:33.920] Taustainfo.
+[00:32:33.920 --> 00:32:38.200] Et ma arvan, et minul viieteist minutiga, ma pean ise kõigepealt hakkama surfama rohkem
+[00:32:38.200 --> 00:32:42.120] ja, ja siis leidma kõik need variandid ja siis alles nagu.
+[00:32:42.120 --> 00:32:45.400] Et see ei lähe vist viisteist minutit, et ma mõtlesingi, et see on selline.
+[00:32:45.400 --> 00:32:50.400] Küsib sul konkreetselt viis küsimust ja sa vastad nendele väga konkreetselt paari la
+[00:32:50.400 --> 00:32:52.640] usega oleks nagu šanssi või?
+[00:32:52.640 --> 00:32:57.240] No ütleme jaa, kuna see on see suurem ala, et ma pean selle eriala nii-öelda ära kaa
+[00:32:57.240 --> 00:33:00.800] rdistama või mingi noh, et see taustainfo oleks tal sealt võtta sealt, võtta sealt võtta
+[00:33:00.800 --> 00:33:02.880] , sealt, arvesta veel seda ja seda ja seda.
+[00:33:02.880 --> 00:33:06.240] Et see on nagu see, aga no see tuleb ära teha ja hiljem on lihtsam äkki.
+[00:33:06.240 --> 00:33:10.760] Ja taustainfoks saad ka dokumendi kaasa anda, kui sul see.
+[00:33:10.760 --> 00:33:14.480] Paketis tavaliselt saab dokumendi kaasa anda, siis see on ka juba taustainfoks.
+[00:33:14.480 --> 00:33:16.160] Aga aitäh, oli kasulik.
+[00:33:16.160 --> 00:33:19.520] Kellelgi veel oli mingi murekoht või ahaa või ohhoo või midagi sellist.
+[00:33:19.520 --> 00:33:23.720] Mina võin oma kogemusest siia kõrvale öelda, et mina tegin omale ühe sellesama nii-öelda
+[00:33:23.720 --> 00:33:25.360] krati.
+[00:33:25.360 --> 00:33:28.200] Ja selle tegemiseks läks seitse tundi.
+[00:33:28.200 --> 00:33:32.040] Aga nüüd ta hoiab mul päevas ikka päris palju tunde kokku.
+[00:33:32.040 --> 00:33:33.440] Ja aastas ka siis?
+[00:33:33.440 --> 00:33:38.640] Jah, nii et alguses see esimese krati tegemine võtabki aega, aga pärast see, mis ta tagasi
+[00:33:38.640 --> 00:33:40.200] annab, on päris suur vahe.
+[00:33:40.200 --> 00:33:47.320] Just, aga algretsepti mõttes roll, probleem, taustainfo, see nagu loogika kla
+[00:33:47.320 --> 00:33:48.160] pib sellega.
+[00:33:48.160 --> 00:33:50.720] Mina kasutan jah natukene teistsugust lähenemist rohkem.
+[00:33:50.720 --> 00:33:51.720] Mis see lähenemine on?
+[00:33:51.720 --> 00:33:57.760] Minul on rohkem see AI-ga vastamisi mõtete põrgatamine, sealt hakkab siis noh, mul on
+[00:33:57.760 --> 00:34:01.960] probleem, eks ju, hakkame koos seda lahendama ja pisitasa minema sealt.
+[00:34:01.960 --> 00:34:07.640] Ja siis selle prompt'iga koos kogu aeg uueneb see kratt, siis jälle saab midagi muud
+[00:34:07.640 --> 00:34:11.760] etud, siis me jälle katsetan, siis tal tuleb õige vastus, ei tule õige, siis jälle küsi
+[00:34:11.760 --> 00:34:15.760] n ta käest, et mis ma saaksin paremini teha, et sa annaksid mulle vot sellise vastuse
+[00:34:15.760 --> 00:34:16.520] .
+[00:34:16.520 --> 00:34:19.680] Ja sa hoiatada projektis rohkem, et tal see mälu jääks kogu aeg.
+[00:34:19.680 --> 00:34:22.320] Jah, just okei, nii saab ka, jah?
+[00:34:22.320 --> 00:34:27.520] Väga hea, nii panen siis seitsmendate mikrofoni ära.
+[00:34:27.520 --> 00:34:29.960] Mikk kõlar just läbi.
+[00:34:29.960 --> 00:34:33.640] Nii.
+[00:34:33.640 --> 00:34:39.720] Et siis, milleks teid need kollased postitid siin on, kes siia juurde tulid, võivad ka
+[00:34:39.720 --> 00:34:43.440] toolile istuda täiesti puhta lehe pealt harjutus.
+[00:34:43.440 --> 00:34:50.880] Et kollased postitid paberil on siis kuue kuni kaheksa sammulise tööprotsessi selline
+[00:34:50.880 --> 00:34:52.000] kaardistamine.
+[00:34:52.000 --> 00:34:53.200] Okei.
+[00:34:53.200 --> 00:35:01.320] Ja mõtleme sellest tööprotsessist, mõtleme mingist nami-nami retseptikogus mingist pi
+[00:35:01.320 --> 00:35:05.880] ruka valmistamise retseptist, eks ole, jahu, muna, piim ja suhkur ja nii edasi, eks ole
+[00:35:05.880 --> 00:35:06.280] .
+[00:35:06.280 --> 00:35:10.400] Sul on nimekiri nagu koostisainetest ja sul on nimekiri sammudest, mis sa pead tegema
+[00:35:10.400 --> 00:35:11.200] , on ju.
+[00:35:11.200 --> 00:35:12.680] Et kook valmis saaks.
+[00:35:12.680 --> 00:35:15.920] Sa midagi sa ei saa ennem panna, kui sa pead midagi panema.
+[00:35:15.920 --> 00:35:19.680] Täpselt samamoodi on ükskõik milline protsess on minu jaoks sellise küpsetamise retse
+[00:35:19.680 --> 00:35:26.400] pti peale ma olen teinud politseiuurijad töölaua, disaini, kiirabimeedikute iPad'i ra
+[00:35:26.400 --> 00:35:29.320] kendust, mingit Selveri skännimisäppi.
+[00:35:29.320 --> 00:35:33.600] Kõikidel on jah, seal mingeid tuhandeid kasutusjuhtusid võib-olla, aga tegelikult kõik
+[00:35:33.600 --> 00:35:38.240] kasutus või noh, probleemid saab nagu kirja panna põhimõtteliselt kuue mõjusa sammuga
+[00:35:38.240 --> 00:35:42.760] , et mis, mis nagu toimub, okei ja tavaliselt seda kõige lihtsam on kirja panna on see
+[00:35:42.760 --> 00:35:47.520] , et siis, et kui teil on mingi protsess, et protsess algab kuskilt ja protsess lõpe
+[00:35:47.520 --> 00:35:52.160] b kuskilt ja seda lipikut, mida te siis saate siin kasutada siin natuke sellise tsir
+[00:35:52.160 --> 00:35:58.400] kuse mängu või noh, sinka-vonka tsirkuse mäng, eks ole, sinka-vunka režiimis nagu läheb
+[00:35:58.400 --> 00:36:04.000] , et vasakult paremini ülemi rida ja siis on alumirida ja siis oleks nagu aega mõelda
+[00:36:04.000 --> 00:36:04.480] .
+[00:36:04.480 --> 00:36:07.360] See võib olla seesama probleem, mis teil ennem oli.
+[00:36:07.360 --> 00:36:12.200] Aga selle probleemi siis mõtlete nagu, et kuidas te nagu protsessi kontekstis, kus ta
+[00:36:12.200 --> 00:36:16.240] asub, mis enne seda probleemi toimub, mis peale seda probleemi toimub, võib-olla see
+[00:36:16.240 --> 00:36:19.640] probleem on protsessi alguses, võib-olla see probleem on protsessi lõpus.
+[00:36:19.640 --> 00:36:21.960] Et panete see protsessi kirja.
+[00:36:21.960 --> 00:36:27.640] Ja selle, mis selle harjutuse mõte on see, et siis me mõtleme, et kus kohas seal, kui
+[00:36:27.640 --> 00:36:31.720] suudate see protsess sinna kirja panna, selle ussi, mis kollased lipikud samamoodi nagu
+[00:36:31.720 --> 00:36:38.200] siin on see, see näidis, eks ole, pastakaga paned selle ussi endale kirja, siis sa tõ
+[00:36:38.200 --> 00:36:43.920] mbate kasvõi ringi ümber, et või siis mõne kommentaari panete, et mida võiks nagu AI
+[00:36:43.920 --> 00:36:50.840] -ga teha selle protsessi sammuga ja tegelikult öeldakse, et, et see protsess hakkab oma
+[00:36:50.840 --> 00:36:54.520] ma nagu, nagu assistendi nagu osasid.
+[00:36:54.520 --> 00:36:59.560] Ja see, ja kui see protsess nagu AI-ga nagu pärast, nagu agendiks ehitatakse, siis see
+[00:36:59.560 --> 00:37:01.760] ageent annab töötama nagu agentse töövoona.
+[00:37:01.760 --> 00:37:02.840] Saate aru, jah?
+[00:37:02.840 --> 00:37:07.720] Et võtad kõigepealt protsessi juppideks lahti ja mõtlete, millises sammus AI võiks nagu
+[00:37:07.720 --> 00:37:13.160] aidata korduvtegevustes ja pärast te vaatate seda protsessile otsa, kui potentsiaalse
+[00:37:13.160 --> 00:37:16.040] t agentset AI töövoogu.
+[00:37:16.040 --> 00:37:19.120] Nii, viis minutit jälle.
+[00:37:19.120 --> 00:37:24.040] Et kes tahab endale telefoni seda nimekirjana teha minugi pärast, kes on siin mingi di
+[00:37:24.040 --> 00:37:29.880] gi-diginutipluti võib teha Notes'i rakenduses või Google Keepe'is või Google Docs'is
+[00:37:29.880 --> 00:37:35.360] selle seda nimekirja stiilis või kes tahab, siis võtke see kollane lipik, pange põlve
+[00:37:35.360 --> 00:37:42.560] peale või nutitelefoni peale kirjutusaluseks ja tehke niisugune, sihuke stagu
+[00:37:42.560 --> 00:37:44.680] rpidi S ja siis need sammud kirjas.
+[00:37:44.680 --> 00:37:51.360] Siin on näidis, on lihtsalt on tüüpiline asi, tuuakse maale ma ei tea beebitoitu.
+[00:37:51.360 --> 00:37:56.760] Espellegrino mineraalvett Itaaliast, sest tüüpiline maaletoomise teema, et sul on seal
+[00:37:56.760 --> 00:38:01.120] tarnijal on tooteuuendus, SBle Griinod on virsiku maitsega.
+[00:38:01.120 --> 00:38:04.320] Kunagi pole maailma ajaloos seda olnud, eks ole, näiteks.
+[00:38:04.320 --> 00:38:11.600] Ja siis on Danja andmed uuenesid, näed virsiku maitseline, uurid, et kas Eesti tu
+[00:38:11.600 --> 00:38:17.200] rul läheb vaja seda, siis pirsiku maitseline tooteinfo siis e-poodide jaoks ära loka
+[00:38:17.200 --> 00:38:19.520] liseerida.
+[00:38:19.520 --> 00:38:25.960] Guugeldamise optimeerimine ja AI otsi optimeerimise ette ettevalmistus korduma kippu
+[00:38:25.960 --> 00:38:31.600] vate küsimustega pildi ja meedia kohandamine, selle virsiku maitselise Spelegrino, Se
+[00:38:31.600 --> 00:38:36.520] lveri lettidele jõudmiseks, turundussõnumit sotsiaalmeediasse, nüüd on meil äge Espe
+[00:38:36.520 --> 00:38:42.320] re Grina ja siin Taukar tantsib sellega muusikavideos.
+[00:38:42.320 --> 00:38:48.480] Siis on kõigi andmete õigekirja kontroll proofreeding ja siis andmete sisestamine e-
+[00:38:48.480 --> 00:38:52.200] poodidesse süsteemidesse, tooteinfohaldusesse igale poole.
+[00:38:52.200 --> 00:39:01.160] See on näidis SBL Greenho maaletoomisest või mähkmeid või püree või autod või C
+[00:39:01.160 --> 00:39:05.600] ovid näomaskid.
+[00:39:05.600 --> 00:39:11.120] Et pange enda ja te see samm võiks olla selline kuus kuni kaheksa, nagu tavaliselt ja
+[00:39:11.120 --> 00:39:13.960] alustage, et lõpuks, et mis on see protsessi lõpp.
+[00:39:13.960 --> 00:39:18.840] Ja suured mõjusad sammud ja tavaliselt öeldakse, et see, tihti see mõjus samm on nii
+[00:39:18.840 --> 00:39:25.720] sugune noh, toimub korra nädalas stiilis asi näiteks, kui on mingi sihuke pikem protsess
+[00:39:25.720 --> 00:39:30.120] , näiteks mingi menetlus või ma ei tea, korra kuus, korra nädalas korra kuus on nagu
+[00:39:30.120 --> 00:39:34.400] piisavalt hea samm.
+[00:39:34.400 --> 00:39:39.120] Nagu suurem protsess nagu tarneahel näiteks.
+[00:39:39.120 --> 00:39:44.760] Viis minti jälle aega.
+[00:39:44.760 --> 00:39:49.960] Nii tundub, et vist inimesed vaatavad vaikselt paremale-vasakule, siis on oma ülesan
+[00:39:49.960 --> 00:39:51.720] dega valmis saanud.
+[00:39:51.720 --> 00:40:00.080] Hea sensor, okei, aga siin see, selle töötoa kirjeldus, siis lu
+[00:40:00.080 --> 00:40:05.960] bas ka seda, et ma näitan ühe nagu AI assistendi loomise ka teile, et tegelikult, kelle
+[00:40:05.960 --> 00:40:12.680] l on mõni tasuline chat-ipi teel või tasuline tööandja --- .
+[00:40:12.680 --> 00:40:19.600] Mida te saate autenticator'iga sisse logida, on kaasas, või on isegi Cloud'e või mille
+[00:40:19.600 --> 00:40:22.120] gipärast ka geimini tasulised.
+[00:40:22.120 --> 00:40:29.040] Et ma teen ühe väga sellise nagu lihtsa nagu AI assistendi ja siis mõte ongi, nagu ma
+[00:40:29.040 --> 00:40:35.120] ennem rääkisin sellest, et, et alguses tehakse nagu, nagu AI assistente korduvkasutus
+[00:40:35.120 --> 00:40:39.800] eks, et põhimõtteliselt mingi AID, mida te hakkate nullist iga nädal tegema, on ju, näiteks
+[00:40:39.800 --> 00:40:44.800] sama teema nullist hakata uuesti uuesti hakata jaurama temaga, uuesti hakata küsima siis
+[00:40:44.800 --> 00:40:48.480] peas peaks nagu krõks käima, et kuule, aga sellest võiks I assistendi teha.
+[00:40:48.480 --> 00:40:52.160] Ehk siis täpselt sama esimene harjutus, mis me tegime.
+[00:40:52.160 --> 00:40:56.840] Noh, mingi probleemi lahendamiseks toimub sul iga nädal või iga kuu ja tegelikult seda
+[00:40:56.840 --> 00:41:02.280] võiks nagu iOS-istendist läbi lasta, et, et, et siis ma näitan siis siukse lihtsa nagu
+[00:41:02.280 --> 00:41:06.680] I assistendi, mida kontoritöös väga tihti läheb vaja.
+[00:41:06.680 --> 00:41:13.840] Ja tihti ongi, kui ma olen ise disainer ka siin vasaku jalaga, ehk siis disaineri nagu
+[00:41:13.840 --> 00:41:19.000] roll on ka nagu info, nagu väga keerulise tehnilise asja nagu lihtsaks loetavaks tege
+[00:41:19.000 --> 00:41:19.720] mine.
+[00:41:19.720 --> 00:41:26.640] Ja üks selline trend on see, et siis AI-ga saadetud email, email'id ja mis AI-ga tehtud
+[00:41:26.640 --> 00:41:30.280] email'ide häda on see, et ta kirjutab rohkem nagu vahtu.
+[00:41:30.280 --> 00:41:34.440] Ja mis nüüd olukorras on see, ma võtan nagu telefoni välja, kolleeg saatis meili.
+[00:41:34.440 --> 00:41:38.320] Ma vaatan, et ma olen abipositiivne, see on AI-ga kirjutatud email, ma ei pahanda see
+[00:41:38.320 --> 00:41:40.680] pärast, ta vastutab selle info saatis mulle.
+[00:41:40.680 --> 00:41:46.120] Aga mida ma näen oma telefonis, sest ta meili nagu kerin ja kerin ja käsi püsti, kes
+[00:41:46.120 --> 00:41:49.880] tunneb juba, et peale kahte ekraani kerimist enam ei viitsi edasi lugeda, las ta hall
+[00:41:49.880 --> 00:41:52.240] kokkuvõtte teha.
+[00:41:52.240 --> 00:41:59.720] Noh, ja käsi püsti, et selle leevenduseks võiks olla, et need sellised info ja otsus
+[00:41:59.720 --> 00:42:03.560] tamise e-mail'id võikski olla paar ekraani kerimist mingite linkidega käsi püsti, kas
+[00:42:03.560 --> 00:42:05.040] tundub, et see on mõistlik.
+[00:42:05.040 --> 00:42:10.640] Vot siis järelikult, kui mul on mingi keeruline tekst või info, et siis selle nagu s
+[00:42:10.640 --> 00:42:14.640] öödavaks tegemine, et siis see kaks ekraani kerimist mobiiltelefoni maailmas on viis
+[00:42:14.640 --> 00:42:16.080] sada märki.
+[00:42:16.080 --> 00:42:21.120] Okei, pool A4 on umbes tuhat ja niisugust A4 on kaks kuni kolm tuhat tavaliselt ja siis
+[00:42:21.120 --> 00:42:27.840] ma siis näitan siis Copilotis, kuidas siis selline väga tihti kasutatav tööriist on nagu
+[00:42:27.840 --> 00:42:30.560] tekstide lühendaja emaili saatmiseks.
+[00:42:30.560 --> 00:42:32.720] On ju, tundub kasulik asi või?
+[00:42:32.720 --> 00:42:37.840] Tekstide lühendaja emaili saatmiseks ja selle nagu näitena, kuidas ta valmis ehitatakse
+[00:42:37.840 --> 00:42:41.280] ja see töötab täpselt samamoodi chatchipitis.
+[00:42:41.280 --> 00:42:47.640] Ja siis koopiletis ja, ja mismoodi puhul on see, et kui sul on see Microsoft 365 nii
+[00:42:47.640 --> 00:42:54.520] -öelda pakett, mis on turvapilves juba, siis sa saad teha AI assistente, millele fai
+[00:42:54.520 --> 00:42:58.240] le ei saa kaasa anda ja Microsoft tahab kakskümmend kuus euri kuus juurde saada, et saa
+[00:42:58.240 --> 00:43:03.240] ksid siis AI assistendile teabevaraks anda failid või sharepointi kaustad, mis igane
+[00:43:03.240 --> 00:43:03.720] s.
+[00:43:03.720 --> 00:43:10.840] Aga, aga põhimõtteliselt juba tasu, tasuta selles mõttes Office paketiga,
+[00:43:10.840 --> 00:43:14.000] mis tuleb siis koparates on nagu I assistente luua.
+[00:43:14.000 --> 00:43:18.320] Et see on nagu väga-väga hea asi ja see, mis minu meelest hakkas alles selle aasta alguses
+[00:43:18.320 --> 00:43:18.920] tööle.
+[00:43:18.920 --> 00:43:23.920] Et varem pidi raha selle eest maksma ja istub ikka raha selle eest maksta ja põhimõtteliselt
+[00:43:23.920 --> 00:43:27.920] absurdne olukord, inimesed maksavad kakskümmend euri kuus mingi funktsionaalsuse eest
+[00:43:27.920 --> 00:43:31.680] , mis on tegelikult neile tööandja koopaljatis nagu olemas.
+[00:43:31.680 --> 00:43:37.640] Nii et teen koolitusi järjest, inimesed nagu Jeesuse mingi sotta juba kulutanud viie
+[00:43:37.640 --> 00:43:41.600] kuuga asja peale, mis on, tööriist on olemas.
+[00:43:41.600 --> 00:43:46.800] Olgu, aga ma siis teen nagu väikse demo, et kellel on nutitelefon, võiks, võib nagu kaasa
+[00:43:46.800 --> 00:43:54.360] ukerdada, kellel on mõni chat-i --- on siis see funktsionaalsus on custom GPT.
+[00:43:54.360 --> 00:44:00.560] Ja Copilot'is on noh, nad nimetasid agendiks, nagu siin Hendrik Roonemaa ja siin Linna
+[00:44:00.560 --> 00:44:06.040] r Viik ja kõik siin laua peal teeme siis Eesti kõige agentsemaks Eesti rahvaks.
+[00:44:06.040 --> 00:44:11.080] Ehk siis tegelikult koopalletikäsitlusesse agent ongi nagu see AI assistent, natuke suure
+[00:44:11.080 --> 00:44:15.240] maks veel, et äkki midagi näeb.
+[00:44:15.240 --> 00:44:19.360] Custom GPT on chatchipitil?
+[00:44:19.360 --> 00:44:27.040] Gemid, jah, jah, ja siis sul on jah, skill'id on põhimõtteliselt no
+[00:44:27.040 --> 00:44:30.160] siin Clode, Clauda ka olemas, aga noh, põhimõtteliselt skill'ide ehitamine nagu Cloud
+[00:44:30.160 --> 00:44:31.400] - rohkem.
+[00:44:31.400 --> 00:44:39.840] Et noh, see skill nagu siis laseb mingi tööülesande läbi, okei, aga et uus agent,
+[00:44:39.840 --> 00:44:46.720] coopilotis siis ehk siis see on nüüd tasuta, tasuta selles mõttes, see ei ole tasuline
+[00:44:46.720 --> 00:44:51.280] koopilet, see on siis see, mis on, mis ta on, mingi seitseteist eurot kuus, Microsof
+[00:44:51.280 --> 00:44:56.600] t kolm kuus viis tavaline korporatiiv Word, Excel Powerpoint nagu pilve, pilve, pilve
+[00:44:56.600 --> 00:45:00.720] pakett ja see on turvapilv, on siin vähemalt on see vapike olemas, et mul on ettevõt
+[00:45:00.720 --> 00:45:05.680] te andmete kaitse, kirjuta midagi tagasi sinna nagu AI poole, teistes AI tarkvarades
+[00:45:05.680 --> 00:45:10.720] tuleb seadetes kinni keerata, ära treeni, ära saada andmeid peaks nagu kinni keerata
+[00:45:10.720 --> 00:45:14.280] , aga siin on vaikimisi kinni, et Microsoftile selle eest respekt.
+[00:45:14.280 --> 00:45:21.280] Ja nii uue agendi loomiseks siis ma jätan selle mingi temaga vestlemise abil nagu sa
+[00:45:21.280 --> 00:45:23.000] mmulaadmise vahele.
+[00:45:23.000 --> 00:45:29.080] Ja ma lihtsalt räägin, et, et kõige olulisem nagu agendi või assistendi kavandamiseks
+[00:45:29.080 --> 00:45:34.080] on see, et sa teadvustad, et tal on üks ühene kast juhiste andmiseks.
+[00:45:34.080 --> 00:45:41.800] Ja üldiselt muu asi on mingi teabevara või selle assistendi metaandmed siis nagu nende
+[00:45:41.800 --> 00:45:47.000] registri pidamiseks, et noh, stiilis leiad üles oma asja, et tegelikult see kogu tra
+[00:45:47.000 --> 00:45:51.720] ll käib nagu instructions ümber ja täpselt samamoodi on see geminiil täpselt samamoodi
+[00:45:51.720 --> 00:45:53.160] on ka teistel.
+[00:45:53.160 --> 00:46:02.360] Ja instructions puhul mina ütlen talle, et mina olen, tema on mul tekstide lü
+[00:46:02.360 --> 00:46:04.480] hemaks tegija.
+[00:46:04.480 --> 00:46:09.040] Nii, tema on tekstide lühemaks tegija, okei.
+[00:46:09.040 --> 00:46:15.160] Ja ma ütlen, et see pealkiri, mis ma annan talle ja see, mis ma kirjelduse annan tal
+[00:46:15.160 --> 00:46:19.360] le, see on registri pidamiseks mulle, kui meil on sada assistenti ehitatud ja ma lei
+[00:46:19.360 --> 00:46:22.800] an üles, mille jaoks see oli, mis ta tegi, ma ei mäleta, eks ole.
+[00:46:22.800 --> 00:46:26.880] Et see ülemine plokk on nagu riistagi pidamine, siis ma ütlen registri pidamine aitab
+[00:46:26.880 --> 00:46:28.520] tekste lühendada, eks ole.
+[00:46:28.520 --> 00:46:30.920] Viiesaja märgi peale veel parem.
+[00:46:30.920 --> 00:46:37.560] Aitab teksti --- viiesaja märgile.
+[00:46:37.560 --> 00:46:42.000] Ja siis noh, paneme viis, viissada.
+[00:46:42.000 --> 00:46:51.000] Või viissada M näiteks, nii ja siis aitab Texta tekste lühendada.
+[00:46:51.000 --> 00:46:56.880] Täpselt custom GPT-ga, chatchiby DSA moodi.
+[00:46:56.880 --> 00:47:04.000] Nii, selle, selles cloud-s mul on, mul on eraldi skill, mis aitab skill'e
+[00:47:04.000 --> 00:47:07.320] teha, et see on natukene teine töövoog, aga põhimõte on nagu ikkagi sama ja nüüd inst
+[00:47:07.320 --> 00:47:12.360] ruction siis, mis me kõige esimesena täna üldse, kõige esimeses harjutuses kõige esimene
+[00:47:12.360 --> 00:47:16.520] lõik oli, mida ma jaurasin siin kogu aeg.
+[00:47:16.520 --> 00:47:20.960] Mis sa pead andma talle?
+[00:47:20.960 --> 00:47:27.360] Roll, jah, roll, roll ja taust, nii et siis sa oled siis, oled siis kontoriassistent
+[00:47:27.360 --> 00:47:30.760] põhimõtteliselt või noh, ütleme siis tekstiassistent.
+[00:47:30.760 --> 00:47:36.960] Oled siis teksti toimetaja.
+[00:47:36.960 --> 00:47:41.160] Kas teksti toimetaja võib võiks olla ametikoht, kus keegi palka saab käsi püsti, nõu
+[00:47:41.160 --> 00:47:44.480] s, arvate ju, Arvamusfestival, jah see roll sobib.
+[00:47:44.480 --> 00:47:46.840] Oled teksti toimetaja, väga hea.
+[00:47:46.840 --> 00:47:56.240] Siis aitad, ütleme midagi aitab, lühendab tekste.
+[00:47:56.240 --> 00:48:04.640] Märgini siis eesmärgiga, et
+[00:48:04.640 --> 00:48:11.520] , et meiliga saata.
+[00:48:11.520 --> 00:48:17.640] Niisugune duaalne käsk talle, lühendad tekste viiesaja märgini.
+[00:48:17.640 --> 00:48:24.320] Eesmärgiga, et meiliga saata ülevaatena edasi, siis need, okei, tundub loogiline või
+[00:48:24.320 --> 00:48:24.520] ?
+[00:48:24.520 --> 00:48:29.600] Põhimõtteliselt kui siukse assistendi teed, sa saad seda pärast näiteks Outlookis, O
+[00:48:29.600 --> 00:48:34.120] utlooki siis rakenduses nagu esile kutsuda nagu IO assistent ja kui sul on siis tasu
+[00:48:34.120 --> 00:48:41.400] line, siis Copilet litsents kakskümmend kuus euri otsas lisaks Office paketile.
+[00:48:41.400 --> 00:48:44.960] Ma ei tee siin Microsofti reklaami, et siis chat'i käib samamoodi, aga miks ma teen,
+[00:48:44.960 --> 00:48:49.280] kuna lihtsalt see kopilati ökosüsteem on nagu küberturvalisuse mõttes kõige-kõige nagu
+[00:48:49.280 --> 00:48:55.200] parem hetkeseisuga nii ja nüüd, mis on nagu väga oluline käiviti, on ju, ennem oli see
+[00:48:55.200 --> 00:48:57.920] , et küsi mul viis küsimust.
+[00:48:57.920 --> 00:49:05.600] Aga praegu ma näiteks käivituks näiteks, et, et hakka kohe tööle nii kui lisan teksti
+[00:49:05.600 --> 00:49:10.320] on ju, ma isegi ei pea ütlema, et ma võtan oma assistendi välja, lisan teksti, see on
+[00:49:10.320 --> 00:49:15.120] nagu restrisse paned, saiad teeb ära, tuleb pruunid saiad, on ju, siis ehita neid as
+[00:49:15.120 --> 00:49:19.400] sistente niimoodi, et nad ja pärast siis, kui teed agentseid töövoogusid nende vahel
+[00:49:19.400 --> 00:49:24.080] , et siis üks assistent lõpetab nende failidega, annab järgmisele edasi, on ju, et siis
+[00:49:24.080 --> 00:49:34.200] , siis ütleme, et siis hakkad tööle.
+[00:49:34.200 --> 00:49:38.320] Nii, lühendad tekste viiesaja märgin, eesmärg on meili saada edasi hakkad töölepe te
+[00:49:38.320 --> 00:49:42.000] ksti lisamist, mõnikord võib hakata tööle peale faili lisamist, ütleme kas teksti või
+[00:49:42.000 --> 00:49:46.880] faili või niisugune.
+[00:49:46.880 --> 00:49:54.160] Et mul on roll juhis, mis tegema peab ja käiviti, on ju väga li
+[00:49:54.160 --> 00:49:58.520] htne, kõigil peaks meelde, võite pilti ka teha, kes tahab endale mälestuseks.
+[00:49:58.520 --> 00:50:02.920] Ja siis ta peaks mul siin rõõmsalt mõtleb.
+[00:50:02.920 --> 00:50:06.440] Create, paremal on plussmärk.
+[00:50:06.440 --> 00:50:10.920] Assistent ja nüüd need assist, neid assistente tehakse erinevaid, ütleme, et meil on
+[00:50:10.920 --> 00:50:18.080] siis, ütleme siis ütleme Saumixer või mis iganes on nagu üks assistent ja ahi on
+[00:50:18.080 --> 00:50:21.520] teine assistent, ahi küpsetab kooki ja Saumixer on see, mis segab kokku, et siis need
+[00:50:21.520 --> 00:50:25.400] mõlemad on nagu assistendid, aga siis ma panen Sau Mikseri ahju tööle, et kook saaks
+[00:50:25.400 --> 00:50:28.880] valmis, mul on agentne töövoog.
+[00:50:28.880 --> 00:50:36.400] Ja nüüd on niimoodi, võtan mingi faili näiteks, viimsi, vaata
+[00:50:36.400 --> 00:50:45.200] nüüd valla koosoleku protokoll PDF.
+[00:50:45.200 --> 00:50:49.040] Me koosoleku protokoll File.
+[00:50:49.040 --> 00:50:52.360] Me leiame mingi koosoleku protokolli, mida on internet täis.
+[00:50:52.360 --> 00:50:58.680] Kogukonna komisjoni koosoleku protokoll näete, siin on kolm A4 mingit juttu.
+[00:50:58.680 --> 00:51:03.760] Nüüd ma laen selle alla, selle faili, download's kataloogi.
+[00:51:03.760 --> 00:51:06.600] Või noh, anname downloads'i.
+[00:51:06.600 --> 00:51:11.800] Nii, soovitan Dowloads'i panna, mitte desktopile, et Windowsil sööb teil vahemälu ära
+[00:51:11.800 --> 00:51:13.320] muidu.
+[00:51:13.320 --> 00:51:17.440] Ja siin on tekstide lühemaks tegija, seda saab ka nupkaga endale ka panna, kui sul on
+[00:51:17.440 --> 00:51:21.320] mingi kakssada assistenti ehitatud, siis võib-olla lemmikud top viis paned knupkaga va
+[00:51:21.320 --> 00:51:26.200] sakule, ta on juba olemas siin vasakul ja mul ei ole mitte muud tägi ja midagi muud siia
+[00:51:26.200 --> 00:51:34.480] vaja toppida, kui see allalaetud dow loads protokoll siia
+[00:51:34.480 --> 00:51:36.120] .
+[00:51:36.120 --> 00:51:38.880] Fil läheb sisse, on ju.
+[00:51:38.880 --> 00:51:41.280] Röstimata saiad röstrisse.
+[00:51:41.280 --> 00:51:46.880] Ja siis assistent peaks tegema mulle viiesaja märgilise teksti, mida edasi saate, põhimõtteliselt
+[00:51:46.880 --> 00:51:50.560] nimetatakse ingliskeelses nagu executive overview.
+[00:51:50.560 --> 00:51:57.600] Noh, sihuke --- ühe ülevaate, lühiülevaade asjast.
+[00:51:57.600 --> 00:52:01.440] Valga kogukonna komisjon alustas Vasalemma põhikooli laste võimalikku liitumist avaliku
+[00:52:01.440 --> 00:52:03.960] kütuse läbimist, anti ülevaade Pakri valule.
+[00:52:03.960 --> 00:52:08.600] Mul tundub see liiga vähe, tegelikult nagu tulemus, nagu ütlesin viissada märki on ju
+[00:52:08.600 --> 00:52:14.480] ja ma ütlen, et lihtsalt käsutan jällegi tee poole pikemaks.
+[00:52:14.480 --> 00:52:18.400] Mul on tunne, et on nagu niisugust nagu kaks meililõiku või niisugune nagu infot eda
+[00:52:18.400 --> 00:52:24.360] stada.
+[00:52:24.360 --> 00:52:30.920] Käsutad on ju, ei ole mingi palun, kallis sõber, assistent.
+[00:52:30.920 --> 00:52:37.160] Põmm, noh, korras käsi püsti, kes tunneb, et niisuguse asja võiks nagu meiliga saata
+[00:52:37.160 --> 00:52:38.520] edasi?
+[00:52:38.520 --> 00:52:44.600] Onju et see on siis näide sellest ja siis ma ei tea, kas see korraldajad kuidagi seda
+[00:52:44.600 --> 00:52:48.440] esitlust nagu jagavad ka, et kellega, otsige mind internetist ülesse, kui on vaja, et
+[00:52:48.440 --> 00:52:54.840] ma kuskile LinkedIn-is võin teile siis selle failina ka jagada ja siis on selle agendi
+[00:52:54.840 --> 00:52:58.640] loomise need sammud, mida ma tegin.
+[00:52:58.640 --> 00:53:02.600] Et, et saatke mulle LinkedInis teade, et ma saadan tagasi teile failina või korralda
+[00:53:02.600 --> 00:53:15.200] jad ka saadavad, aga siin on need sammud, mis ma tegin selle assistendi loomiseks.
+[00:53:15.200 --> 00:53:24.160] Ma annan Ai positiivne jah, ma aktseptin seda.
+[00:53:24.160 --> 00:53:30.440] Vot see on see, kui ta paneks sinna alguses kirja alguses ühe lõigu oma inimliku nagu
+[00:53:30.440 --> 00:53:36.000] sissejuhatust kirja lõppu kokkuvõtteks ühe lõigu inimliku sissejuhatuseks ja see koos
+[00:53:36.000 --> 00:53:41.120] oleku protokolli sisu on seal vahel, siis ma tõenäoliselt, no kui ma näen seal mingi
+[00:53:41.120 --> 00:53:46.240] Estinglish on vahepeal, eks ole, siis ma saan aru.
+[00:53:46.240 --> 00:53:51.480] Siin ma ikkagi, ma, ma arvan, et ma kõiki asju ei tunne ära, aga kui niimoodi, et sisse
+[00:53:51.480 --> 00:53:54.600] juhatav lõik ja kokkuvõttev lõik on ka nagu AI poolt tehtud, siis ma tavaliselt tunne
+[00:53:54.600 --> 00:53:58.520] n ära.
+[00:53:58.520 --> 00:54:05.200] Ei, ta teeb ikka seal jääb nagu seda seal on see, et ka sinu, sinu liha nagu noh, si
+[00:54:05.200 --> 00:54:08.560] nu, sinu hinge ei ole seal sees, et noh, selles mõttes su kolleegid teavad, et sa ta
+[00:54:08.560 --> 00:54:13.840] valiselt räägid kohvinurgas kogu aeg ütled, et ma ei tea, mingi nagu sõna kasutan mi
+[00:54:13.840 --> 00:54:17.920] ngeid parasiitsõnu, et siis tõenäoliselt vaadatakse meedias ka väga palju nagu sõnasid
+[00:54:17.920 --> 00:54:23.600] ja ei tule, et siis tehtud.
+[00:54:23.600 --> 00:54:37.960] Nojah, jah.
+[00:54:37.960 --> 00:54:45.360] Ja, ja ikka jah, see ettekanne oli õige tehtud.
+[00:54:45.360 --> 00:54:49.000] Aga selles mõttes, et mina toimetasin kõik laused üle, tähendab, et kas Andres räägi
+[00:54:49.000 --> 00:54:51.280] ks seda või ei räägiks.
+[00:54:51.280 --> 00:54:56.640] Kas ma usun, et see info on siis slaidide peal Arvi poolt tehtud tõene või mitte?
+[00:54:56.640 --> 00:54:58.960] Et see on jah.
+[00:54:58.960 --> 00:55:02.680] Aga need tähevead, mis seal näiteks mul sõnaviga oli, see oli nagu ini- , kuna ma to
+[00:55:02.680 --> 00:55:08.960] imetasin selle lause kiiresti ümber, siis.
+[00:55:08.960 --> 00:55:14.360] No näiteks ja, ja selles mõttes, et on jah, aga meil on see, kus see seitsmekümnenda
+[00:55:14.360 --> 00:55:17.280] te mikrofon on siin juhtme otsas.
+[00:55:17.280 --> 00:55:23.240] Et kuna on siin Arvamusfestival, ma korra siin vajutan.
+[00:55:23.240 --> 00:55:28.400] Kuna meil on homme ka koolituspäev, siis teg- , et Bil Mari ütles, et nagu hea töö on
+[00:55:28.400 --> 00:55:29.760] ju, sellega on hästi.
+[00:55:29.760 --> 00:55:33.640] Aga et siis väike tagasiside ka tänase sessioonile, et see on homse ettevalmistuseks
+[00:55:33.640 --> 00:55:38.240] ja siis meil on mingi seitsme seitsmendate mikrofon siin.
+[00:55:38.240 --> 00:55:42.440] Et siis, kes tahab midagi küsida, et siis ma saan nagu vastata, et tulge siia.
+[00:55:42.440 --> 00:55:44.840] Küsige.
+[00:55:44.840 --> 00:55:50.000] Teised kuulevad ka.
+[00:55:50.000 --> 00:55:56.480] Ma küsin, mul on huvi häkke, ütelge siis neid sõnu, millega te ära tunnete, et noh, neid
+[00:55:56.480 --> 00:56:00.960] nüansse, millega, et oh, see on aega tehtud, tüüpilisi, vaata ma lugesin niisugust ar
+[00:56:00.960 --> 00:56:09.400] tiklit, et see pole mitte nii, see on nii ja pelgalt ja niisugused sõnad.
+[00:56:09.400 --> 00:56:15.840] Ma tahaks ühte mingit sellist, ma tahan igas lõigus mingit, mingit eestlaslikku maitse
+[00:56:15.840 --> 00:56:21.840] kat nagu slängi näha ja kui on kõik väga korrektne või kuidagi ma isegi näen, et me siin
+[00:56:21.840 --> 00:56:25.600] intellektuaalid või mis iganes, neil on oma mingisugused slängid.
+[00:56:25.600 --> 00:56:30.480] Kui ma ei leia neid, siis ma üsna tavaliselt.
+[00:56:30.480 --> 00:56:34.600] Ja, ja jah, ma ei leia, siis tundub, et on AI, jah, jah.
+[00:56:34.600 --> 00:56:39.040] Nii küsige veel, meil on siin ja andke tagasiside ka, et meil homme on samasugune üri
+[00:56:39.040 --> 00:56:43.280] tus, et äkki lihvime või midagi.
+[00:56:43.280 --> 00:56:45.440] Ja samasugune asi ja see.
+[00:56:45.440 --> 00:56:48.880] Neli saatke oma sõbrad siia istuma.
+[00:56:48.880 --> 00:56:55.520] Tule siia, no see venib sinna poole tooli hunnikuni, et sa võid natuke tagasi minna sellega
+[00:56:55.520 --> 00:56:58.240] teine lugu.
+[00:56:58.240 --> 00:57:02.760] Tuttav oli, et just vastu pidades, ta sai märkuse, et miks sa mulle AI-ga kirjad kirjuta
+[00:57:02.760 --> 00:57:07.680] d, polnud AI-d elu sees kasutanud.
+[00:57:07.680 --> 00:57:15.000] Et jälle see, et jah see ongi see, et kui sa oled harjunud ka
+[00:57:15.000 --> 00:57:21.800] kolleegilt sellist nagu armastusega tehtud, isegi kui ta võib olla väga kriitiline või
+[00:57:21.800 --> 00:57:25.960] mis iganes, sa tunned ära, et kas sellesse kirja on nagu doseeritud sellist armastus
+[00:57:25.960 --> 00:57:31.080] t teise inimese vastu, aga nagu AI-lt ei tule seda, et see kuidagi ei saa aru.
+[00:57:31.080 --> 00:57:37.400] Küsige.
+[00:57:37.400 --> 00:57:41.800] Arvamusfestival on, ega siin ei ole mingi vaikusfestival.
+[00:57:41.800 --> 00:57:47.640] Me enne rääkisime sellest, et, et AI lihtsustab meie, ei võta meie tööd ära, vaid lihtsalt
+[00:57:47.640 --> 00:57:48.880] mingil määral lihtsustab või.
+[00:57:48.880 --> 00:57:49.960] Mingid lõigud on.
+[00:57:49.960 --> 00:57:57.160] Mingid lõigud võtab ära, aga mis te arvate sellest, et tänu sellele tööandja oo
+[00:57:57.160 --> 00:58:02.600] tus töötajale on tõusnud tootlikkuse osas ja võib-olla natuke ebareaalselt tõusnud, et
+[00:58:02.600 --> 00:58:05.240] nii palju ta ka ära ei võta, kui oodatakse?
+[00:58:05.240 --> 00:58:09.280] Et vastupidi nagu töötaja stress on tegelikult suuremaks läinud.
+[00:58:09.280 --> 00:58:13.480] Jah, võid hoida mikrofoni, muidu mul hakkab siin kajama.
+[00:58:13.480 --> 00:58:18.440] Ma just tõin siia Kerlin Tiigemäega, meil oli podcast, ta rääkis natuke AI läbipõlemise
+[00:58:18.440 --> 00:58:19.320] st.
+[00:58:19.320 --> 00:58:25.440] Kus inimesed, kes ei oska AI-d kasutada hästi või tõhusalt, kardavad tööst ilma jääda
+[00:58:25.440 --> 00:58:25.560] .
+[00:58:25.560 --> 00:58:31.920] Ja teistpidi inimesed, kes kasutavad, kui nad kardavad enda nagu valesti kuidagi kasuta
+[00:58:31.920 --> 00:58:39.640] vad, et nagu, nagu, nagu kaks, kaks nagu äärmust ja, ja noh, seal seal ongi, no mul ül
+[00:58:39.640 --> 00:58:47.160] diselt tundub, et täna ostetakse mingisugune odav Skilseri koolitus, kus mingi indu seal
+[00:58:47.160 --> 00:58:51.040] väga segases keeles üritab nagu õpetada.
+[00:58:51.040 --> 00:58:56.240] Ja siis palun litsents kõigile kakskümmend üheksa EURi kuus ja õppige versus see, et
+[00:58:56.240 --> 00:59:01.320] siis kutsuda minu kolleeg mõni või mina või mingi professionaalne koolitaja sisse, et
+[00:59:01.320 --> 00:59:04.800] siis organisatsioonid on korralikult sisekoolitused teha, nii nagu tehti Excelile oma
+[00:59:04.800 --> 00:59:11.360] l ajal või mis iganes Google'ile, et, et ma näen, et paljud organisatsioonid nagu kooli
+[00:59:11.360 --> 00:59:17.320] tamise koha pealt nagu ei investeeri ikkagi piisavalt ja see, et noh, te nüüd peate tõ
+[00:59:17.320 --> 00:59:22.880] husamalt tööle hakkama ja kasutage AI-d ja siis seal on, esiteks on see, kui hästi nende
+[00:59:22.880 --> 00:59:27.760] tööprotsess EuroopaI direktiivi suhestub nendele reeglistiku, eks ole, diskrimineeri
+[00:59:27.760 --> 00:59:32.200] mised ja kõik asjad, mis seal nagu on ja tegelikult noh, juhtkonnad ei tea seda, nad
+[00:59:32.200 --> 00:59:33.880] pole ise ka ennast koolitanud.
+[00:59:33.880 --> 00:59:36.440] See hakkab nagu peast pihta.
+[00:59:36.440 --> 00:59:42.360] Sellepärast me koolitame teda siin.
+[00:59:42.360 --> 00:59:45.760] Nii küsimus.
+[00:59:45.760 --> 00:59:50.840] Tervist, mul ei ole isegi võib-olla nii palju küsimus kui sama asi, et vastu kajada ja
+[00:59:50.840 --> 00:59:56.360] võib-olla isiklikust perspektiivist just varasemast kogemusest töötades, et samamoodi
+[00:59:56.360 --> 01:00:01.800] tööandjal on olnud palju suure eelduse, et nüüd võtavad kõik meil ettevõttes kasutus
+[01:00:01.800 --> 01:00:07.200] ele ai ja jube kiireks muutuvad kõik protsessid, hakkame tööd, loomingulist tööd sama
+[01:00:07.200 --> 01:00:10.920] moodi, mõõtma töötundides.
+[01:00:10.920 --> 01:00:13.680] Ja näiteks Jira punktides, mis on tuttav.
+[01:00:13.680 --> 01:00:17.640] Aga probleemiks on saanud see, et tihtipeale just väiksemates ettevõttes samamoodi, kui
+[01:00:17.640 --> 01:00:23.240] me räägime näiteks turundustegevustest, müügitegevustest, ei ole paljuski ära defineeritud
+[01:00:23.240 --> 01:00:24.960] tegelikult see tööprotsess.
+[01:00:24.960 --> 01:00:27.880] Mis me täna proovisime sinka-munka usina teha.
+[01:00:27.880 --> 01:00:34.360] Täpselt ja et, et kui me tahame kirjutada ikkagi näiteks mingit artiklit, et see toimu
+[01:00:34.360 --> 01:00:40.080] ks kiiresti AI-ga, kui meil ei ole teada, kellele me seda täpselt kirjutame, mis on siis
+[01:00:40.080 --> 01:00:44.600] artikli eesmärk defineeritud, kuidas me peaksime kõlama, siis tulebki see, mida kõik
+[01:00:44.600 --> 01:00:46.960] nimetavad selleks AI slopiks on ju.
+[01:00:46.960 --> 01:00:51.920] Et väga selgelt peab olema organisatsioonis arusaam sees, mida, kellele, mis ja mille
+[01:00:51.920 --> 01:00:53.120] pärast tehakse.
+[01:00:53.120 --> 01:00:58.000] Täpselt väga hea tähelepanek, aga teeme ühe piduliku aplausi iseendale, kõik olid väga
+[01:00:58.000 --> 01:01:11.825] asjalikud ja hea töö.
